@@ -24,4 +24,4 @@ jobs:
         run: python -m pip install .
 
       - name: Lidl Angebote abrufen
-        run: python main.py "Berlin Lichtenrade"
+                run: python main.py "12307 Nuthestraße" --latitude 52.39781 --longitude 13.39193
