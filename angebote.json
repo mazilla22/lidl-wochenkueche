@@ -1,0 +1,668 @@
+{
+  "store": "Lichtenrade",
+  "store_id": "DE7395",
+  "updated": "2026-12-15T05:13:30.986654+00:00",
+  "count": 66,
+  "offers": [
+    {
+      "id": "27064403-58fe-4a3e-aa70-75e563df6e14",
+      "title": "Milka I Love Milka",
+      "brand": null,
+      "price": "1.39 €",
+      "old_price": "3.69 €",
+      "discount": "-62%",
+      "price_per_unit": "1 kg = 12.19/12.64/13.24",
+      "period": "2026-12-13 - 2026-12-19"
+    },
+    {
+      "id": "1053705f-2941-4141-b580-3e05d6cfbf69",
+      "title": "Barilla Nudeln",
+      "brand": "BARILLA",
+      "price": "1.35 €",
+      "old_price": "3.59 €",
+      "discount": "-62%",
+      "price_per_unit": "1 kg = 1.35",
+      "period": "2026-12-13 - 2026-12-19"
+    },
+    {
+      "id": "d732ce3d-8a2f-420d-9131-9432491a0ace",
+      "title": "Lavazza Ganze Bohnen",
+      "brand": "LAVAZZA",
+      "price": "11.49 €",
+      "old_price": "19.99 €",
+      "discount": "-42%",
+      "price_per_unit": "1 kg = 11.49",
+      "period": "2026-12-13 - 2026-12-19"
+    },
+    {
+      "id": "1c992f1b-d9f1-40f1-bd37-411c105a066a",
+      "title": "Rote Kiwi",
+      "brand": null,
+      "price": "2.29 €",
+      "old_price": "2.49 €",
+      "discount": "-8%",
+      "price_per_unit": null,
+      "period": "2026-12-13 - 2026-12-19"
+    },
+    {
+      "id": "36e36d54-4e95-452c-934b-008f44e0e7e1",
+      "title": "Tomaten Mix",
+      "brand": null,
+      "price": "1.99 €",
+      "old_price": "2.99 €",
+      "discount": "-33%",
+      "price_per_unit": "1 kg = 3.98",
+      "period": "2026-12-13 - 2026-12-19"
+    },
+    {
+      "id": "04f4eafe-21ad-4fd9-ae78-abd8782e464d",
+      "title": "Rote Spitzpaprika",
+      "brand": null,
+      "price": "1.79 €",
+      "old_price": "2.29 €",
+      "discount": "-21%",
+      "price_per_unit": "1 kg = 3.58",
+      "period": "2026-12-13 - 2026-12-19"
+    },
+    {
+      "id": "f42b68d3-daec-4126-ae88-8337da18d025",
+      "title": "Fenchel, lose",
+      "brand": null,
+      "price": "1.99 €/kg",
+      "old_price": "2.49 €/kg",
+      "discount": "-20%",
+      "price_per_unit": null,
+      "period": "2026-12-13 - 2026-12-19"
+    },
+    {
+      "id": "a5d6290b-d262-4c78-a896-ce8a5ab91fd3",
+      "title": "Fairtrade Passionsfrucht",
+      "brand": null,
+      "price": "2.39 €",
+      "old_price": "2.69 €",
+      "discount": "-11%",
+      "price_per_unit": null,
+      "period": "2026-12-13 - 2026-12-19"
+    },
+    {
+      "id": "67ac7826-e0c9-4175-a13d-72e193299992",
+      "title": "Zuckerhutfichte im Jutesack",
+      "brand": null,
+      "price": "10.99 €",
+      "old_price": "12.99 €",
+      "discount": "-15%",
+      "price_per_unit": null,
+      "period": "2026-12-10 - 2026-12-16"
+    },
+    {
+      "id": "a550ea3f-2db1-4773-ab1b-c7024daeb5c8",
+      "title": "Christrose",
+      "brand": null,
+      "price": "2.79 €",
+      "old_price": "3.49 €",
+      "discount": "-20%",
+      "price_per_unit": null,
+      "period": "2026-11-08 - 2026-12-24"
+    },
+    {
+      "id": "1e70a9b2-f1e4-42ec-8d96-480168a2aa70",
+      "title": "Buttercroissant",
+      "brand": null,
+      "price": "0.98 €",
+      "old_price": "-",
+      "discount": "2+1",
+      "price_per_unit": null,
+      "period": "2026-12-13 - 2026-12-19"
+    },
+    {
+      "id": "1fff2eae-62e5-45ca-88fd-cb178442b814",
+      "title": "Wienerle Croissant",
+      "brand": null,
+      "price": "1.98 €",
+      "old_price": "-",
+      "discount": "2+1",
+      "price_per_unit": null,
+      "period": "2026-12-13 - 2026-12-19"
+    },
+    {
+      "id": "56ca4bd5-3e26-4697-90c1-7452afdc9990",
+      "title": "Metzgerfrisch Frische Hähnchenflügel",
+      "brand": "METZGERFRISCH",
+      "price": "4.49 €",
+      "old_price": "5.49 €",
+      "discount": "-18%",
+      "price_per_unit": "1 kg = 4.08",
+      "period": "2026-12-13 - 2026-12-19"
+    },
+    {
+      "id": "fb410ca2-09b8-474e-9b34-fef8e06d8e1b",
+      "title": "Metzgerfrisch Rinder-Minutensteaks",
+      "brand": "METZGERFRISCH",
+      "price": "4.99 €",
+      "old_price": "5.99 €",
+      "discount": "-16%",
+      "price_per_unit": "1 kg = 15.59",
+      "period": "2026-12-13 - 2026-12-19"
+    },
+    {
+      "id": "0d0536e9-7c01-4f19-a9cf-399eaa3f2335",
+      "title": "Metzgerfrisch Frische Hähnchen Brustfilets XXL",
+      "brand": "METZGERFRISCH",
+      "price": "15.69 €",
+      "old_price": "16.49 €",
+      "discount": "-0,80€",
+      "price_per_unit": "1 kg = 7.85",
+      "period": "2026-12-13 - 2026-12-19"
+    },
+    {
+      "id": "cdc275e2-1acd-4322-ab5a-a1cdcbec24c5",
+      "title": "Deluxe Crème Brûlée",
+      "brand": "DELUXE",
+      "price": "1.69 €",
+      "old_price": "1.99 €",
+      "discount": "-15%",
+      "price_per_unit": "1 kg = 8.45",
+      "period": "2026-12-15 - 2026-12-18"
+    },
+    {
+      "id": "e4166501-df3a-42e8-a877-3beaf0dba6d5",
+      "title": "Milbona Käse",
+      "brand": "MILBONA",
+      "price": "0.88 €",
+      "old_price": "0.99 €",
+      "discount": "-11%",
+      "price_per_unit": "1 kg = 5.87",
+      "period": "2026-12-13 - 2026-12-19"
+    },
+    {
+      "id": "56c6ec98-2e70-42e2-9346-811466d46044",
+      "title": "Chef Select High Protein Salat Shaker",
+      "brand": "CHEF SELECT",
+      "price": "2.39 €",
+      "old_price": "2.99 €",
+      "discount": "-20%",
+      "price_per_unit": "1 kg = 9.56",
+      "period": "2026-12-13 - 2026-12-19"
+    },
+    {
+      "id": "8c232498-fef3-4cfd-8748-2d59d488f8f4",
+      "title": "Patros Weißkäse",
+      "brand": "PATROS",
+      "price": "1.99 €",
+      "old_price": "3.29 €",
+      "discount": "-39%",
+      "price_per_unit": "1 kg = 11.06/13.27",
+      "period": "2026-12-13 - 2026-12-19"
+    },
+    {
+      "id": "259810f5-0221-4227-988f-a8a1d3c02eef",
+      "title": "Milbona Bioland Käse am Stück",
+      "brand": "MILBONA",
+      "price": "1.89 €",
+      "old_price": "2.29 €",
+      "discount": "-17%",
+      "price_per_unit": "1 kg = 9.45",
+      "period": "2026-12-13 - 2026-12-19"
+    },
+    {
+      "id": "216d7bd1-d288-4e0f-a765-b887d96c39b5",
+      "title": "Milbona Back-Camembert",
+      "brand": "MILBONA",
+      "price": "2.19 €",
+      "old_price": "2.99 €",
+      "discount": "-26%",
+      "price_per_unit": "1 kg = 6.26/7.30",
+      "period": "2026-12-13 - 2026-12-19"
+    },
+    {
+      "id": "b9a751a3-ee42-48c8-9f7b-defd05741853",
+      "title": "Chef Select Bowl",
+      "brand": "CHEF SELECT",
+      "price": "3.99 €",
+      "old_price": "4.79 €",
+      "discount": "-16%",
+      "price_per_unit": "1 kg = 10.64",
+      "period": "2026-12-13 - 2026-12-19"
+    },
+    {
+      "id": "0223312d-803e-4211-a2af-b95174d89593",
+      "title": "Milbona Weißkäse",
+      "brand": "MILBONA",
+      "price": "5.99 €",
+      "old_price": "6.99 €",
+      "discount": "-14%",
+      "price_per_unit": "1 kg = 5.99/3.99",
+      "period": "2026-12-13 - 2026-12-19"
+    },
+    {
+      "id": "9e0edc0f-ed1e-447d-8efd-62868fcc4472",
+      "title": "Kerrygold Butter",
+      "brand": null,
+      "price": "0.88 €",
+      "old_price": "3.29 €",
+      "discount": "-73%",
+      "price_per_unit": "1 kg = 3.52/4.40",
+      "period": "2026-12-13 - 2026-12-19"
+    },
+    {
+      "id": "471b499c-7816-48a5-863b-b5ba0a3b5583",
+      "title": "Deluxe Tiramisu",
+      "brand": "Deluxe",
+      "price": "2.49 €",
+      "old_price": "2.99 €",
+      "discount": "-16%",
+      "price_per_unit": "1 kg = 4.98",
+      "period": "2026-12-09 - 2026-12-15"
+    },
+    {
+      "id": "f7c12897-69a1-481c-84ef-29995686be1e",
+      "title": "Wagner Piccolinis Salami",
+      "brand": "WAGNER",
+      "price": "4.99 €",
+      "old_price": "8.99 €",
+      "discount": "-44%",
+      "price_per_unit": "1 kg = 6.93",
+      "period": "2026-12-13 - 2026-12-19"
+    },
+    {
+      "id": "126071b7-b51e-448d-968c-0223bdd3f0ef",
+      "title": "Deluxe MSC Argentinische Rotgarnelen",
+      "brand": "DELUXE",
+      "price": "19.99 €",
+      "old_price": "22.99 €",
+      "discount": "-13%",
+      "price_per_unit": "1 kg = 10.00",
+      "period": "2026-12-13 - 2026-12-19"
+    },
+    {
+      "id": "2879769c-db01-4845-ad92-94e5ae79f769",
+      "title": "J.D.GROSS Schokolierte Früchte",
+      "brand": "J.D.GROSS",
+      "price": "2.49 €",
+      "old_price": "2.99 €",
+      "discount": "-16%",
+      "price_per_unit": "1 kg = 12.45",
+      "period": "2026-12-15 - 2026-12-21"
+    },
+    {
+      "id": "d7ea8dc9-76c4-44c2-a53e-8ca707519afd",
+      "title": "Alesto Gefriergetrocknete Früchte",
+      "brand": "ALESTO",
+      "price": "2.99 €",
+      "old_price": "3.99 €",
+      "discount": "-25%",
+      "price_per_unit": "1 kg = 59.80",
+      "period": "2026-12-13 - 2026-12-19"
+    },
+    {
+      "id": "dcb7442f-4b2a-466c-ab35-9be8548cd8ef",
+      "title": "Kania Zuckerreduzierte Saucen",
+      "brand": "KANIA",
+      "price": "1.79 €",
+      "old_price": "2.49 €",
+      "discount": "-28%",
+      "price_per_unit": "1 l = 5.97",
+      "period": "2026-12-13 - 2026-12-19"
+    },
+    {
+      "id": "b7c0793c-9832-446a-8a6f-fc22a8befc30",
+      "title": "Milbona Haltbare Schlagsahne",
+      "brand": "MILBONA",
+      "price": "0.59 €",
+      "old_price": "0.89 €",
+      "discount": "-33%",
+      "price_per_unit": "1 kg = 2.95",
+      "period": "2026-12-13 - 2026-12-19"
+    },
+    {
+      "id": "a2de29ca-0125-4987-91b6-e6caffc2845c",
+      "title": "Giulio Pasotti Pinot Lugana DOC, Weißwein, trocken",
+      "brand": "GIULIO PASOTTI",
+      "price": "5.79 €",
+      "old_price": "6.49 €",
+      "discount": "-10%",
+      "price_per_unit": "1 l = 7.72",
+      "period": "2026-12-13 - 2026-12-19"
+    },
+    {
+      "id": "834b07a2-5d33-483d-a7b4-9da2aac00652",
+      "title": "Solevita Zero Sirup",
+      "brand": "SOLEVITA",
+      "price": "1.29 €",
+      "old_price": "1.99 €",
+      "discount": "-35%",
+      "price_per_unit": "1 l = 22.63",
+      "period": "2026-12-13 - 2026-12-19"
+    },
+    {
+      "id": "f2e1db99-789e-4988-bc40-aca2bb48714c",
+      "title": "Mister Choc Toffee & Nuts",
+      "brand": "MISTER CHOC",
+      "price": "1.11 €",
+      "old_price": "1.39 €",
+      "discount": "-20%",
+      "price_per_unit": "1 kg = 8.88",
+      "period": "2026-12-13 - 2026-12-19"
+    },
+    {
+      "id": "b0afd071-2bfb-408e-bf19-c57e810a6e41",
+      "title": "Milbona Schmelzkäse",
+      "brand": "MILBONA",
+      "price": "1.19 €",
+      "old_price": "1.49 €",
+      "discount": "-20%",
+      "price_per_unit": "1 kg = 5.95",
+      "period": "2026-12-13 - 2026-12-19"
+    },
+    {
+      "id": "a5d8ef68-2a55-4fa2-ab29-b71895eb228c",
+      "title": "Ritter Sport Bunte Vielfalt",
+      "brand": "RITTER SPORT",
+      "price": "0.79 €",
+      "old_price": "1.99 €",
+      "discount": "-60%",
+      "price_per_unit": "1 kg = 7.90",
+      "period": "2026-12-13 - 2026-12-19"
+    },
+    {
+      "id": "0b774b6e-dda3-4877-bc07-74eb21d7b8c0",
+      "title": "Ültje Erdnüsse",
+      "brand": null,
+      "price": "1.49 €",
+      "old_price": "2.49 €",
+      "discount": "-40%",
+      "price_per_unit": "1 kg = 8.28",
+      "period": "2026-12-13 - 2026-12-19"
+    },
+    {
+      "id": "41fe34dd-1adc-4967-98fc-c3571d44877d",
+      "title": "Deluxe Paleta Serrana Reserva",
+      "brand": "DELUXE",
+      "price": "39.99 €",
+      "old_price": "47.99 €",
+      "discount": "-16%",
+      "price_per_unit": null,
+      "period": "2026-12-09 - 2026-12-15"
+    },
+    {
+      "id": "bbeb25f2-a742-4a56-b05b-7462d357dc0a",
+      "title": "tetesept Vitamin D3 1500",
+      "brand": null,
+      "price": "2.99 €",
+      "old_price": "3.45 €",
+      "discount": "-13%",
+      "price_per_unit": null,
+      "period": "2026-12-13 - 2026-12-19"
+    },
+    {
+      "id": "d455c1ad-1111-479e-b035-76e47ae37d2d",
+      "title": "Max's World Gourmet Knusprige Kroketten",
+      "brand": "MAX'S WORLD",
+      "price": "6.69 €",
+      "old_price": "7.45 €",
+      "discount": "-10%",
+      "price_per_unit": "1 kg = 2.23",
+      "period": "2026-12-13 - 2026-12-19"
+    },
+    {
+      "id": "02ae1702-8ed1-41ca-91bb-ca50cc7a9d2e",
+      "title": "Mila's World Herzhafte Häppchen",
+      "brand": "MILA'S WORLD",
+      "price": "0.79 €",
+      "old_price": "0.89 €",
+      "discount": "-11%",
+      "price_per_unit": "1 kg = 1.90",
+      "period": "2026-12-13 - 2026-12-19"
+    },
+    {
+      "id": "234f0b25-bbbc-4f6d-bd9d-30a47e013765",
+      "title": "Abschließbarer Fenstergriff",
+      "brand": null,
+      "price": "3.33 €",
+      "old_price": "4.99 €",
+      "discount": "Ab 3 Stück",
+      "price_per_unit": null,
+      "period": "2026-12-14 - 2026-12-20"
+    },
+    {
+      "id": "6e99831e-dd02-4a24-a4a6-60e3cf04997f",
+      "title": "Klapptritt, 3-stufig",
+      "brand": null,
+      "price": "19.99 €",
+      "old_price": "24.99 €",
+      "discount": "-20%",
+      "price_per_unit": null,
+      "period": "2026-12-14 - 2026-12-20"
+    },
+    {
+      "id": "631dc261-8014-455d-914a-394dbb4aae0a",
+      "title": "PARKSIDE Akku-Kombigerät 20 V",
+      "brand": "PARKSIDE",
+      "price": "39.99 €",
+      "old_price": "49.99 €",
+      "discount": "-20%",
+      "price_per_unit": null,
+      "period": "2026-12-14 - 2026-12-20"
+    },
+    {
+      "id": "8300c83d-0abb-4aa2-8b81-fcd3ee08a09b",
+      "title": "PARKSIDE Umzugskarton",
+      "brand": "PARKSIDE",
+      "price": "1.49 €",
+      "old_price": "1.99 €",
+      "discount": "Ab 10 Stück",
+      "price_per_unit": null,
+      "period": "2026-12-14 - 2026-12-20"
+    },
+    {
+      "id": "64991dfd-a80b-4b42-b589-58072b6dbfba",
+      "title": "ABUS Schlüssel-Aufbewahrungsbox",
+      "brand": "ABUS",
+      "price": "11.99 €",
+      "old_price": "14.99 €",
+      "discount": "-20%",
+      "price_per_unit": null,
+      "period": "2026-12-14 - 2026-12-20"
+    },
+    {
+      "id": "cab4b246-8f6e-43c6-9255-5eabf31be6be",
+      "title": "SILVERCREST Doppelzonen-Heißluftfritteuse",
+      "brand": "SILVERCREST",
+      "price": "49.99 €",
+      "old_price": "69.99 €",
+      "discount": "-28%",
+      "price_per_unit": null,
+      "period": "2026-12-14 - 2026-12-20"
+    },
+    {
+      "id": "096d784b-0f05-4ae1-bbdf-1a4197d1c186",
+      "title": "SILVERCREST Multizerkleinerer",
+      "brand": "SILVERCREST",
+      "price": "5.99 €",
+      "old_price": "8.99 €",
+      "discount": "-33%",
+      "price_per_unit": null,
+      "period": "2026-12-14 - 2026-12-20"
+    },
+    {
+      "id": "4300b592-6e92-4582-b203-e1cf1833d39b",
+      "title": "auf alle Eigenmarken-Socken",
+      "brand": null,
+      "price": "-30%",
+      "old_price": "-",
+      "discount": "Spare",
+      "price_per_unit": null,
+      "period": "2026-12-14 - 2026-12-20"
+    },
+    {
+      "id": "9d9dd751-ebb6-4c5c-9b08-3ad369106f00",
+      "title": "auf ausgewählte Markenartikel (Adidas + Nike + Reebok)",
+      "brand": null,
+      "price": "-30%",
+      "old_price": "-",
+      "discount": "Spare",
+      "price_per_unit": null,
+      "period": "2026-12-14 - 2026-12-20"
+    },
+    {
+      "id": "433d4a2c-ff7f-4846-a13b-0043984fe69c",
+      "title": "Silit Edelstahl-Wokpfanne",
+      "brand": null,
+      "price": "59.99 €",
+      "old_price": "69.99 €",
+      "discount": "-10€",
+      "price_per_unit": null,
+      "period": "2026-12-14 - 2026-12-20"
+    },
+    {
+      "id": "14de1aaf-ef2e-4163-839a-72085150e6b3",
+      "title": "Bottle Stack Flaschen- Organizer, 2er Set",
+      "brand": null,
+      "price": "4.99 €",
+      "old_price": "6.99 €",
+      "discount": "-2€",
+      "price_per_unit": null,
+      "period": "2026-12-14 - 2026-12-20"
+    },
+    {
+      "id": "8464c7ce-fec0-40a1-ae9a-d9facaa7cf1c",
+      "title": "Ravensburger 3D-Puzzle Fahrzeuge",
+      "brand": "RAVENSBURGER",
+      "price": "14.99 €",
+      "old_price": "19.99 €",
+      "discount": "-25%",
+      "price_per_unit": null,
+      "period": "2026-12-10 - 2026-12-16"
+    },
+    {
+      "id": "8a6d3927-d5db-426f-b0a1-b375d84fd0f5",
+      "title": "Ravensburger 3D-Puzzle Gebäude",
+      "brand": "RAVENSBURGER",
+      "price": "14.99 €",
+      "old_price": "19.99 €",
+      "discount": "-25%",
+      "price_per_unit": null,
+      "period": "2026-12-10 - 2026-12-16"
+    },
+    {
+      "id": "47080032-d38b-4e56-bd8f-ca86ddb72781",
+      "title": "LUPIBLOX Spiele-Set",
+      "brand": "LUPIBLOX",
+      "price": "19.99 €",
+      "old_price": "24.99 €",
+      "discount": "-20%",
+      "price_per_unit": null,
+      "period": "2026-12-10 - 2026-12-16"
+    },
+    {
+      "id": "2e537664-7332-486e-be78-ac6bc069e689",
+      "title": "LUPILU Holz-Küche",
+      "brand": "LUPILU",
+      "price": "29.99 €",
+      "old_price": "39.99 €",
+      "discount": "-25%",
+      "price_per_unit": null,
+      "period": "2026-12-10 - 2026-12-16"
+    },
+    {
+      "id": "7c5a5dda-6256-40ac-8107-1438e6d9ccae",
+      "title": "LUPILU Tischtheater",
+      "brand": "LUPILU",
+      "price": "9.99 €",
+      "old_price": "19.99 €",
+      "discount": "-50%",
+      "price_per_unit": null,
+      "period": "2026-12-10 - 2026-12-16"
+    },
+    {
+      "id": "61ae4e19-f0f6-4236-a8b0-1adef211c882",
+      "title": "Wimmel-/Rätsel-/Malbuch",
+      "brand": null,
+      "price": "2.66 €",
+      "old_price": "3.99 €",
+      "discount": "Ab 3 Stück",
+      "price_per_unit": null,
+      "period": "2026-12-10 - 2026-12-16"
+    },
+    {
+      "id": "13420828-63cf-4f8d-8f47-df71d8cb8ad7",
+      "title": "SANSIBAR Hot-Stone-Set",
+      "brand": "SANSIBAR",
+      "price": "12.49 €",
+      "old_price": "14.99 €",
+      "discount": "Ab 2 Stück",
+      "price_per_unit": null,
+      "period": "2026-12-07 - 2026-12-20"
+    },
+    {
+      "id": "afd3d007-6a44-4110-9129-0eb3d2e26158",
+      "title": "Verschlussfix Bohrlochfüller",
+      "brand": "VERSCHLUSSFIX",
+      "price": "3.99 €",
+      "old_price": "4.99 €",
+      "discount": "Ab 2 Stück",
+      "price_per_unit": null,
+      "period": "2026-12-07 - 2026-12-20"
+    },
+    {
+      "id": "0e82709d-4130-4851-8a0d-e24281fef5dd",
+      "title": "EVOLOXX Wandfarbe, 4,5l, weiß",
+      "brand": "EVOLOXX",
+      "price": "49.99 €",
+      "old_price": "89.99 €",
+      "discount": "-44%",
+      "price_per_unit": null,
+      "period": "2026-12-07 - 2026-12-20"
+    },
+    {
+      "id": "210546cf-5218-4d53-94a7-939c42508a93",
+      "title": "PARKSIDE Maler-Renoviersortiment",
+      "brand": "PARKSIDE",
+      "price": "1.33 €",
+      "old_price": "2 €",
+      "discount": "Ab 3 Stück/Sets",
+      "price_per_unit": null,
+      "period": "2026-12-07 - 2026-12-20"
+    },
+    {
+      "id": "50e86060-5de4-469a-b2c5-1b5245b078ca",
+      "title": "Nur Die Strumpfhose/Leggins/Socken",
+      "brand": "NUR DIE",
+      "price": "4.99 €",
+      "old_price": "6.99 €",
+      "discount": "Ab 2 Stück/Sets",
+      "price_per_unit": null,
+      "period": "2026-11-25 - 2026-12-20"
+    },
+    {
+      "id": "d5bf76c8-36a6-4ed3-be79-d9180788645c",
+      "title": "Dirt Devil Reinigungshelfer",
+      "brand": null,
+      "price": "1.33 €",
+      "old_price": "2 €",
+      "discount": "Ab 3 Stück",
+      "price_per_unit": null,
+      "period": "2026-11-16 - 2026-12-20"
+    },
+    {
+      "id": "4fa03dcd-49b7-4c4e-a9e1-ba9e92b0d4d5",
+      "title": "JES COLLECTION Küchen-/Haushaltshelfer",
+      "brand": "JES COLLECTION",
+      "price": "1.33 €",
+      "old_price": "2 €",
+      "discount": "Ab 3 Stück",
+      "price_per_unit": null,
+      "period": "2026-08-17 - 2026-12-20"
+    },
+    {
+      "id": "45b1ca7b-8639-453d-aad0-93e7555be610",
+      "title": "Cien BEAUTY Beauty-Sortiment",
+      "brand": "CIEN BEAUTY",
+      "price": "-33%",
+      "old_price": "-",
+      "discount": "Ab 3 Stück/Sets",
+      "price_per_unit": null,
+      "period": "2026-08-13 - 2026-12-20"
+    }
+  ]
+}
