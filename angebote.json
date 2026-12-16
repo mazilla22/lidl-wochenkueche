@@ -1,9 +1,29 @@
 {
   "store": "Lichtenrade",
   "store_id": "DE7395",
-  "updated": "2026-12-15T05:13:30.986654+00:00",
-  "count": 66,
+  "updated": "2026-12-16T15:54:54.773145+00:00",
+  "count": 81,
   "offers": [
+    {
+      "id": "77153d81-9eb8-4d39-8509-e6c8e7b75355",
+      "title": "Danone Actimel XXL",
+      "brand": null,
+      "price": "2.99 €",
+      "old_price": "5.89 €",
+      "discount": "-50%",
+      "price_per_unit": "1 kg = 2.49",
+      "period": "2026-12-17 - 2026-12-19"
+    },
+    {
+      "id": "810a0059-5761-4e79-b367-903c8b81d617",
+      "title": "Lavazza Ganze Bohnen",
+      "brand": "LAVAZZA",
+      "price": "9.89 €",
+      "old_price": "19.99 €",
+      "discount": "-50%",
+      "price_per_unit": "1 kg = 9.89",
+      "period": "2026-12-16 - 2026-12-19"
+    },
     {
       "id": "27064403-58fe-4a3e-aa70-75e563df6e14",
       "title": "Milka I Love Milka",
@@ -25,13 +45,13 @@
       "period": "2026-12-13 - 2026-12-19"
     },
     {
-      "id": "d732ce3d-8a2f-420d-9131-9432491a0ace",
-      "title": "Lavazza Ganze Bohnen",
-      "brand": "LAVAZZA",
-      "price": "11.49 €",
-      "old_price": "19.99 €",
-      "discount": "-42%",
-      "price_per_unit": "1 kg = 11.49",
+      "id": "9e0edc0f-ed1e-447d-8efd-62868fcc4472",
+      "title": "Kerrygold Butter",
+      "brand": null,
+      "price": "0.88 €",
+      "old_price": "3.29 €",
+      "discount": "-73%",
+      "price_per_unit": "1 kg = 3.52/4.40",
       "period": "2026-12-13 - 2026-12-19"
     },
     {
@@ -155,6 +175,26 @@
       "period": "2026-12-13 - 2026-12-19"
     },
     {
+      "id": "b153e36f-2e51-431a-b9e0-53d0c942ac31",
+      "title": "Rügenwalder Mühle Pommersche Leberwurst/Teewurst",
+      "brand": "RÜGENWALDER MÜHLE",
+      "price": "1.49 €",
+      "old_price": "2.69 €",
+      "discount": "-44%",
+      "price_per_unit": "1 kg = 11.92",
+      "period": "2026-12-17 - 2026-12-19"
+    },
+    {
+      "id": "70e99f03-748c-4690-b61f-415d87d9c7a2",
+      "title": "Deluxe Tiramisu",
+      "brand": "DELUXE",
+      "price": "2.49 €",
+      "old_price": "2.99 €",
+      "discount": "-16%",
+      "price_per_unit": "1 kg = 4.98",
+      "period": "2026-12-16 - 2026-12-22"
+    },
+    {
       "id": "cdc275e2-1acd-4322-ab5a-a1cdcbec24c5",
       "title": "Deluxe Crème Brûlée",
       "brand": "DELUXE",
@@ -235,24 +275,44 @@
       "period": "2026-12-13 - 2026-12-19"
     },
     {
-      "id": "9e0edc0f-ed1e-447d-8efd-62868fcc4472",
-      "title": "Kerrygold Butter",
+      "id": "9d72bccd-f137-41e6-8182-b869aa531c03",
+      "title": "Langnese Magnum",
       "brand": null,
-      "price": "0.88 €",
-      "old_price": "3.29 €",
-      "discount": "-73%",
-      "price_per_unit": "1 kg = 3.52/4.40",
-      "period": "2026-12-13 - 2026-12-19"
+      "price": "2.99 €",
+      "old_price": "5.49 €",
+      "discount": "-45%",
+      "price_per_unit": "1 l = 4.98/5.16",
+      "period": "2026-12-17 - 2026-12-19"
     },
     {
-      "id": "471b499c-7816-48a5-863b-b5ba0a3b5583",
-      "title": "Deluxe Tiramisu",
-      "brand": "Deluxe",
-      "price": "2.49 €",
-      "old_price": "2.99 €",
-      "discount": "-16%",
-      "price_per_unit": "1 kg = 4.98",
-      "period": "2026-12-09 - 2026-12-15"
+      "id": "4e8ccc71-7584-4764-8c94-ac6c324ade3b",
+      "title": "Ben & Jerry's Eis",
+      "brand": null,
+      "price": "3.99 €",
+      "old_price": "6.99 €",
+      "discount": "-42%",
+      "price_per_unit": "1 l = 8.58",
+      "period": "2026-12-17 - 2026-12-19"
+    },
+    {
+      "id": "43046c5f-96d0-437b-aed4-df82903dbdd5",
+      "title": "Deluxe Mini Sahne Dessert",
+      "brand": "DELUXE",
+      "price": "3.99 €",
+      "old_price": "4.99 €",
+      "discount": "-20%",
+      "price_per_unit": "1 kg = 32.18",
+      "period": "2026-12-16 - 2026-12-24"
+    },
+    {
+      "id": "ac65861c-e49d-4e8f-b2cf-7045235440e8",
+      "title": "Deluxe Törtchen",
+      "brand": "DELUXE",
+      "price": "3.99 €",
+      "old_price": "4.99 €",
+      "discount": "-20%",
+      "price_per_unit": "1 kg = 24.94/26.60/36.27/39.90",
+      "period": "2026-12-16 - 2026-12-24"
     },
     {
       "id": "f7c12897-69a1-481c-84ef-29995686be1e",
@@ -273,6 +333,86 @@
       "discount": "-13%",
       "price_per_unit": "1 kg = 10.00",
       "period": "2026-12-13 - 2026-12-19"
+    },
+    {
+      "id": "704cfaa8-c4f6-4975-a54b-ba1f2baa506d",
+      "title": "Vita D'or Reines Rapsöl",
+      "brand": "VITA D’OR",
+      "price": "1.35 €",
+      "old_price": "1.69 €",
+      "discount": "-20%",
+      "price_per_unit": "1 l = 1.35",
+      "period": "2026-12-17 - 2026-12-19"
+    },
+    {
+      "id": "fa516be1-0033-4f08-a609-c340b8cf7de6",
+      "title": "Mars Mixed Minis",
+      "brand": "MARS",
+      "price": "3.99 €",
+      "old_price": "4.99 €",
+      "discount": "-20%",
+      "price_per_unit": "1 kg = 9.98",
+      "period": "2026-12-17 - 2026-12-19"
+    },
+    {
+      "id": "a059bfff-1798-44e5-a77e-8d6f44c76b26",
+      "title": "Sondey Cookies",
+      "brand": "SONDEY",
+      "price": "1.19 €",
+      "old_price": "1.49 €",
+      "discount": "-20%",
+      "price_per_unit": "1 kg = 5.29",
+      "period": "2026-12-17 - 2026-12-19"
+    },
+    {
+      "id": "1b84803d-81da-446a-9ed0-23e7f1f33fc3",
+      "title": "Maggi Fix",
+      "brand": "MAGGI",
+      "price": "0.49 €",
+      "old_price": "1.09 €",
+      "discount": "-55%",
+      "price_per_unit": "1 kg = 18.85/16.33/14.85/13.61/12.56/11.95/10.21",
+      "period": "2026-12-17 - 2026-12-19"
+    },
+    {
+      "id": "603b2cc9-fd95-40e4-8d72-d8090cf38a9c",
+      "title": "Ramazzotti",
+      "brand": "RAMAZZOTTI",
+      "price": "8.49 €",
+      "old_price": "13.99 €",
+      "discount": "-39%",
+      "price_per_unit": "1 l = 12.13",
+      "period": "2026-12-17 - 2026-12-19"
+    },
+    {
+      "id": "04916c31-a8d1-433e-a529-c161abe5a93d",
+      "title": "funny-frisch Intense Chips",
+      "brand": "FUNNY-FRISCH",
+      "price": "1.19 €",
+      "old_price": "1.99 €",
+      "discount": "-40%",
+      "price_per_unit": "1 kg = 10.82",
+      "period": "2026-12-17 - 2026-12-26"
+    },
+    {
+      "id": "5fb996c8-0571-47dc-830f-557b6c110f8b",
+      "title": "Hohes C",
+      "brand": null,
+      "price": "1.29 €",
+      "old_price": "2.89 €",
+      "discount": "-55%",
+      "price_per_unit": "1 l = 1.29",
+      "period": "2026-12-17 - 2026-12-19"
+    },
+    {
+      "id": "0c727d1d-870a-4af7-93bd-c0f135910f00",
+      "title": "Kania Wildgerichte",
+      "brand": "KANIA",
+      "price": "4.49 €",
+      "old_price": "4.99 €",
+      "discount": "-10%",
+      "price_per_unit": "1 kg = 11.23",
+      "period": "2026-12-16 - 2026-12-24"
     },
     {
       "id": "2879769c-db01-4845-ad92-94e5ae79f769",
@@ -375,14 +515,14 @@
       "period": "2026-12-13 - 2026-12-19"
     },
     {
-      "id": "41fe34dd-1adc-4967-98fc-c3571d44877d",
-      "title": "Deluxe Paleta Serrana Reserva",
-      "brand": "DELUXE",
-      "price": "39.99 €",
-      "old_price": "47.99 €",
-      "discount": "-16%",
-      "price_per_unit": null,
-      "period": "2026-12-09 - 2026-12-15"
+      "id": "2da181fc-5740-4692-bcea-c0a9c535051b",
+      "title": "Persil Waschmittel Gel, Pulver oder Discs",
+      "brand": null,
+      "price": "13.99 €",
+      "old_price": "27.99 €",
+      "discount": "-50%",
+      "price_per_unit": "1 WL = 0.19/0.16/0.14",
+      "period": "2026-12-17 - 2026-12-19"
     },
     {
       "id": "bbeb25f2-a742-4a56-b05b-7462d357dc0a",
@@ -413,6 +553,16 @@
       "discount": "-11%",
       "price_per_unit": "1 kg = 1.90",
       "period": "2026-12-13 - 2026-12-19"
+    },
+    {
+      "id": "5b93e6c7-b6f0-4d84-9b52-af754d9dd10d",
+      "title": "Crelando Malkoffer",
+      "brand": "CRELANDO",
+      "price": "29.99 €",
+      "old_price": "39.99 €",
+      "discount": "-25%",
+      "price_per_unit": null,
+      "period": "2026-12-17 - 2026-12-23"
     },
     {
       "id": "234f0b25-bbbc-4f6d-bd9d-30a47e013765",
