@@ -1,8 +1,8 @@
 {
   "store": "Lichtenrade",
   "store_id": "DE7395",
-  "updated": "2026-12-16T15:54:54.773145+00:00",
-  "count": 81,
+  "updated": "2026-12-17T11:34:24.119083+00:00",
+  "count": 77,
   "offers": [
     {
       "id": "77153d81-9eb8-4d39-8509-e6c8e7b75355",
@@ -55,6 +55,16 @@
       "period": "2026-12-13 - 2026-12-19"
     },
     {
+      "id": "d6d6f9e2-acc5-4c27-bb8b-f64a48ed1743",
+      "title": "Ananas, lose",
+      "brand": null,
+      "price": "1.99 €",
+      "old_price": "2.69 €",
+      "discount": "-13%",
+      "price_per_unit": "kg-Preis",
+      "period": "2026-12-17 - 2026-12-19"
+    },
+    {
       "id": "1c992f1b-d9f1-40f1-bd37-411c105a066a",
       "title": "Rote Kiwi",
       "brand": null,
@@ -103,16 +113,6 @@
       "discount": "-11%",
       "price_per_unit": null,
       "period": "2026-12-13 - 2026-12-19"
-    },
-    {
-      "id": "67ac7826-e0c9-4175-a13d-72e193299992",
-      "title": "Zuckerhutfichte im Jutesack",
-      "brand": null,
-      "price": "10.99 €",
-      "old_price": "12.99 €",
-      "discount": "-15%",
-      "price_per_unit": null,
-      "period": "2026-12-10 - 2026-12-16"
     },
     {
       "id": "a550ea3f-2db1-4773-ab1b-c7024daeb5c8",
@@ -292,6 +292,16 @@
       "old_price": "6.99 €",
       "discount": "-42%",
       "price_per_unit": "1 l = 8.58",
+      "period": "2026-12-17 - 2026-12-19"
+    },
+    {
+      "id": "a0affebe-b66a-4897-9a17-d38dcbf4c73b",
+      "title": "Iglo Fischstäbchen / Filegro XXL",
+      "brand": "IGLO",
+      "price": "3.99 €",
+      "old_price": "8.79 €",
+      "discount": "-54%",
+      "price_per_unit": "1 kg = 4.75/5.48/8.31",
       "period": "2026-12-17 - 2026-12-19"
     },
     {
@@ -565,6 +575,16 @@
       "period": "2026-12-17 - 2026-12-23"
     },
     {
+      "id": "93ea669f-5b6c-438b-a0b7-0a66238480b1",
+      "title": "Akku-Maniküre-Pediküre-Set",
+      "brand": "CIEN BEAUTY",
+      "price": "12.99 €",
+      "old_price": "17.99 €",
+      "discount": "-27%",
+      "price_per_unit": null,
+      "period": "2026-12-17 - 2026-12-23"
+    },
+    {
       "id": "234f0b25-bbbc-4f6d-bd9d-30a47e013765",
       "title": "Abschließbarer Fenstergriff",
       "brand": null,
@@ -673,66 +693,6 @@
       "discount": "-2€",
       "price_per_unit": null,
       "period": "2026-12-14 - 2026-12-20"
-    },
-    {
-      "id": "8464c7ce-fec0-40a1-ae9a-d9facaa7cf1c",
-      "title": "Ravensburger 3D-Puzzle Fahrzeuge",
-      "brand": "RAVENSBURGER",
-      "price": "14.99 €",
-      "old_price": "19.99 €",
-      "discount": "-25%",
-      "price_per_unit": null,
-      "period": "2026-12-10 - 2026-12-16"
-    },
-    {
-      "id": "8a6d3927-d5db-426f-b0a1-b375d84fd0f5",
-      "title": "Ravensburger 3D-Puzzle Gebäude",
-      "brand": "RAVENSBURGER",
-      "price": "14.99 €",
-      "old_price": "19.99 €",
-      "discount": "-25%",
-      "price_per_unit": null,
-      "period": "2026-12-10 - 2026-12-16"
-    },
-    {
-      "id": "47080032-d38b-4e56-bd8f-ca86ddb72781",
-      "title": "LUPIBLOX Spiele-Set",
-      "brand": "LUPIBLOX",
-      "price": "19.99 €",
-      "old_price": "24.99 €",
-      "discount": "-20%",
-      "price_per_unit": null,
-      "period": "2026-12-10 - 2026-12-16"
-    },
-    {
-      "id": "2e537664-7332-486e-be78-ac6bc069e689",
-      "title": "LUPILU Holz-Küche",
-      "brand": "LUPILU",
-      "price": "29.99 €",
-      "old_price": "39.99 €",
-      "discount": "-25%",
-      "price_per_unit": null,
-      "period": "2026-12-10 - 2026-12-16"
-    },
-    {
-      "id": "7c5a5dda-6256-40ac-8107-1438e6d9ccae",
-      "title": "LUPILU Tischtheater",
-      "brand": "LUPILU",
-      "price": "9.99 €",
-      "old_price": "19.99 €",
-      "discount": "-50%",
-      "price_per_unit": null,
-      "period": "2026-12-10 - 2026-12-16"
-    },
-    {
-      "id": "61ae4e19-f0f6-4236-a8b0-1adef211c882",
-      "title": "Wimmel-/Rätsel-/Malbuch",
-      "brand": null,
-      "price": "2.66 €",
-      "old_price": "3.99 €",
-      "discount": "Ab 3 Stück",
-      "price_per_unit": null,
-      "period": "2026-12-10 - 2026-12-16"
     },
     {
       "id": "13420828-63cf-4f8d-8f47-df71d8cb8ad7",
