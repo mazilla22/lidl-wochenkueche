@@ -1,8 +1,8 @@
 {
   "store": "Lichtenrade",
   "store_id": "DE7395",
-  "updated": "2026-12-17T11:34:24.119083+00:00",
-  "count": 77,
+  "updated": "2026-12-18T11:07:39.209396+00:00",
+  "count": 81,
   "offers": [
     {
       "id": "77153d81-9eb8-4d39-8509-e6c8e7b75355",
@@ -143,6 +143,16 @@
       "discount": "2+1",
       "price_per_unit": null,
       "period": "2026-12-13 - 2026-12-19"
+    },
+    {
+      "id": "649ed14a-57f8-490a-87b3-9ef9a32c9862",
+      "title": "Metzgerfrisch Puten-Oberkeulen-Rollbraten",
+      "brand": "METZGERFRISCH",
+      "price": "5.49 €",
+      "old_price": "5.99 €",
+      "discount": "-0,50€",
+      "price_per_unit": "1 kg = 5.49",
+      "period": "2026-12-18 - 2026-12-19"
     },
     {
       "id": "56ca4bd5-3e26-4697-90c1-7452afdc9990",
@@ -345,6 +355,16 @@
       "period": "2026-12-13 - 2026-12-19"
     },
     {
+      "id": "2e0652a3-8e52-42a1-a20b-1c122337ed45",
+      "title": "Aperol",
+      "brand": null,
+      "price": "7.99 €",
+      "old_price": "13.99 €",
+      "discount": "-42%",
+      "price_per_unit": "1 l = 11.41",
+      "period": "2026-12-18 - 2026-12-19"
+    },
+    {
       "id": "704cfaa8-c4f6-4975-a54b-ba1f2baa506d",
       "title": "Vita D'or Reines Rapsöl",
       "brand": "VITA D’OR",
@@ -523,6 +543,26 @@
       "discount": "-40%",
       "price_per_unit": "1 kg = 8.28",
       "period": "2026-12-13 - 2026-12-19"
+    },
+    {
+      "id": "99e612b0-a669-4d53-813a-e0521a5c1d70",
+      "title": "auf alle Dentalux Artikel",
+      "brand": "DENTALUX",
+      "price": "-15%",
+      "old_price": "-",
+      "discount": "Spare",
+      "price_per_unit": null,
+      "period": "2026-12-18 - 2026-12-19"
+    },
+    {
+      "id": "2d88c5d0-d455-42df-a7d6-0fe8ba44c14c",
+      "title": "auf alle Dentalux Artikel",
+      "brand": "DENTALUX",
+      "price": "-15%",
+      "old_price": "-",
+      "discount": "Spare",
+      "price_per_unit": null,
+      "period": "2026-12-18 - 2026-12-19"
     },
     {
       "id": "2da181fc-5740-4692-bcea-c0a9c535051b",
@@ -732,7 +772,7 @@
       "old_price": "2 €",
       "discount": "Ab 3 Stück/Sets",
       "price_per_unit": null,
-      "period": "2026-12-07 - 2026-12-20"
+      "period": "2026-12-07 - 2026-12-27"
     },
     {
       "id": "50e86060-5de4-469a-b2c5-1b5245b078ca",
@@ -742,7 +782,7 @@
       "old_price": "6.99 €",
       "discount": "Ab 2 Stück/Sets",
       "price_per_unit": null,
-      "period": "2026-11-25 - 2026-12-20"
+      "period": "2026-11-25 - 2026-12-27"
     },
     {
       "id": "d5bf76c8-36a6-4ed3-be79-d9180788645c",
@@ -752,7 +792,7 @@
       "old_price": "2 €",
       "discount": "Ab 3 Stück",
       "price_per_unit": null,
-      "period": "2026-11-16 - 2026-12-20"
+      "period": "2026-11-16 - 2026-12-27"
     },
     {
       "id": "4fa03dcd-49b7-4c4e-a9e1-ba9e92b0d4d5",
@@ -762,7 +802,7 @@
       "old_price": "2 €",
       "discount": "Ab 3 Stück",
       "price_per_unit": null,
-      "period": "2026-08-17 - 2026-12-20"
+      "period": "2026-08-17 - 2026-12-27"
     },
     {
       "id": "45b1ca7b-8639-453d-aad0-93e7555be610",
@@ -772,7 +812,7 @@
       "old_price": "-",
       "discount": "Ab 3 Stück/Sets",
       "price_per_unit": null,
-      "period": "2026-08-13 - 2026-12-20"
+      "period": "2026-08-13 - 2026-12-27"
     }
   ]
 }
