@@ -1,8 +1,8 @@
 {
   "store": "Lichtenrade",
   "store_id": "DE7395",
-  "updated": "2026-12-20T10:43:01.677346+00:00",
-  "count": 70,
+  "updated": "2026-12-21T12:51:11.168524+00:00",
+  "count": 62,
   "offers": [
     {
       "id": "221b147e-9315-4a55-a05b-555bfb010d9e",
@@ -155,6 +155,16 @@
       "period": "2026-12-20 - 2026-12-26"
     },
     {
+      "id": "e69f2d74-0f57-4532-aab4-2dcc6685714a",
+      "title": "Metzgerfrisch Frische junge Ente",
+      "brand": "METZGERFRISCH",
+      "price": "7.98 €",
+      "old_price": "10.98 €",
+      "discount": "-27%",
+      "price_per_unit": "1 kg = 3.99",
+      "period": "2026-12-21 - 2026-12-24"
+    },
+    {
       "id": "b159377e-589e-442b-9808-87b6866615dc",
       "title": "Metzgerfrisch Frische Hähnchen-Oberkeulen",
       "brand": "METZGERFRISCH",
@@ -173,16 +183,6 @@
       "discount": "-35%",
       "price_per_unit": "1 kg = 7.77",
       "period": "2026-12-20 - 2026-12-26"
-    },
-    {
-      "id": "cabaa5b4-c05e-4b53-9c89-f5625ae4e786",
-      "title": "Metzgerfrisch Frische junge Ente",
-      "brand": "METZGERFRISCH",
-      "price": "3.99 €/kg",
-      "old_price": "5.49 €/kg",
-      "discount": "-27%",
-      "price_per_unit": "1 kg = 3.99",
-      "period": "2026-12-20 - 2026-12-24"
     },
     {
       "id": "53a0719a-f991-4aed-8ce5-8436dfbee26a",
@@ -485,6 +485,66 @@
       "period": "2026-12-20 - 2026-12-26"
     },
     {
+      "id": "47550020-7e04-4315-bb43-762ab3097e22",
+      "title": "bodum Teebereiter",
+      "brand": "BODUM",
+      "price": "9.99 €",
+      "old_price": "11.99 €",
+      "discount": "-16%",
+      "price_per_unit": null,
+      "period": "2026-12-21 - 2026-12-27"
+    },
+    {
+      "id": "1e091e22-a53a-4df5-8f9d-f4409f94cab3",
+      "title": "Silvercrest Doppelschlitz-Toaster",
+      "brand": "SILVERCREST",
+      "price": "9.99 €",
+      "old_price": "14.99 €",
+      "discount": "-33%",
+      "price_per_unit": null,
+      "period": "2026-12-21 - 2026-12-27"
+    },
+    {
+      "id": "0b350eb6-8c26-4110-92df-ab90efeb6cb0",
+      "title": "Silvercrest Wasserkocher",
+      "brand": "SILVERCREST",
+      "price": "9.99 €",
+      "old_price": "14.99 €",
+      "discount": "-33%",
+      "price_per_unit": null,
+      "period": "2026-12-21 - 2026-12-27"
+    },
+    {
+      "id": "367fa693-e5f3-4b17-b6db-ffbcfebe0f13",
+      "title": "Silvercrest Aluguss-Schmorpfanne",
+      "brand": "SILVERCREST",
+      "price": "9.99 €",
+      "old_price": "14.99 €",
+      "discount": "-33%",
+      "price_per_unit": null,
+      "period": "2026-12-21 - 2026-12-27"
+    },
+    {
+      "id": "3eead462-ec8e-4904-bfdd-96b60de9345b",
+      "title": "auf Weihnachts-Bekleidung",
+      "brand": null,
+      "price": "-30%",
+      "old_price": "-",
+      "discount": "Spare",
+      "price_per_unit": null,
+      "period": "2026-12-21 - 2026-12-27"
+    },
+    {
+      "id": "ec598817-099a-406e-a716-b3b604549317",
+      "title": "auf Strenesse Blue Artikel",
+      "brand": "STRENESSE BLUE",
+      "price": "-30%",
+      "old_price": "-",
+      "discount": "Spare",
+      "price_per_unit": null,
+      "period": "2026-12-21 - 2026-12-27"
+    },
+    {
       "id": "e1f2e0df-0446-40fd-8e17-0bfbec0a4b2d",
       "title": "auf Weihnachtsdeko",
       "brand": null,
@@ -513,146 +573,6 @@
       "discount": "-27%",
       "price_per_unit": null,
       "period": "2026-12-17 - 2026-12-23"
-    },
-    {
-      "id": "234f0b25-bbbc-4f6d-bd9d-30a47e013765",
-      "title": "Abschließbarer Fenstergriff",
-      "brand": null,
-      "price": "3.33 €",
-      "old_price": "4.99 €",
-      "discount": "Ab 3 Stück",
-      "price_per_unit": null,
-      "period": "2026-12-14 - 2026-12-20"
-    },
-    {
-      "id": "6e99831e-dd02-4a24-a4a6-60e3cf04997f",
-      "title": "Klapptritt, 3-stufig",
-      "brand": null,
-      "price": "19.99 €",
-      "old_price": "24.99 €",
-      "discount": "-20%",
-      "price_per_unit": null,
-      "period": "2026-12-14 - 2026-12-20"
-    },
-    {
-      "id": "631dc261-8014-455d-914a-394dbb4aae0a",
-      "title": "PARKSIDE Akku-Kombigerät 20 V",
-      "brand": "PARKSIDE",
-      "price": "39.99 €",
-      "old_price": "49.99 €",
-      "discount": "-20%",
-      "price_per_unit": null,
-      "period": "2026-12-14 - 2026-12-20"
-    },
-    {
-      "id": "8300c83d-0abb-4aa2-8b81-fcd3ee08a09b",
-      "title": "PARKSIDE Umzugskarton",
-      "brand": "PARKSIDE",
-      "price": "1.49 €",
-      "old_price": "1.99 €",
-      "discount": "Ab 10 Stück",
-      "price_per_unit": null,
-      "period": "2026-12-14 - 2026-12-20"
-    },
-    {
-      "id": "64991dfd-a80b-4b42-b589-58072b6dbfba",
-      "title": "ABUS Schlüssel-Aufbewahrungsbox",
-      "brand": "ABUS",
-      "price": "11.99 €",
-      "old_price": "14.99 €",
-      "discount": "-20%",
-      "price_per_unit": null,
-      "period": "2026-12-14 - 2026-12-20"
-    },
-    {
-      "id": "cab4b246-8f6e-43c6-9255-5eabf31be6be",
-      "title": "SILVERCREST Doppelzonen-Heißluftfritteuse",
-      "brand": "SILVERCREST",
-      "price": "49.99 €",
-      "old_price": "69.99 €",
-      "discount": "-28%",
-      "price_per_unit": null,
-      "period": "2026-12-14 - 2026-12-20"
-    },
-    {
-      "id": "096d784b-0f05-4ae1-bbdf-1a4197d1c186",
-      "title": "SILVERCREST Multizerkleinerer",
-      "brand": "SILVERCREST",
-      "price": "5.99 €",
-      "old_price": "8.99 €",
-      "discount": "-33%",
-      "price_per_unit": null,
-      "period": "2026-12-14 - 2026-12-20"
-    },
-    {
-      "id": "4300b592-6e92-4582-b203-e1cf1833d39b",
-      "title": "auf alle Eigenmarken-Socken",
-      "brand": null,
-      "price": "-30%",
-      "old_price": "-",
-      "discount": "Spare",
-      "price_per_unit": null,
-      "period": "2026-12-14 - 2026-12-20"
-    },
-    {
-      "id": "9d9dd751-ebb6-4c5c-9b08-3ad369106f00",
-      "title": "auf ausgewählte Markenartikel (Adidas + Nike + Reebok)",
-      "brand": null,
-      "price": "-30%",
-      "old_price": "-",
-      "discount": "Spare",
-      "price_per_unit": null,
-      "period": "2026-12-14 - 2026-12-20"
-    },
-    {
-      "id": "433d4a2c-ff7f-4846-a13b-0043984fe69c",
-      "title": "Silit Edelstahl-Wokpfanne",
-      "brand": null,
-      "price": "59.99 €",
-      "old_price": "69.99 €",
-      "discount": "-10€",
-      "price_per_unit": null,
-      "period": "2026-12-14 - 2026-12-20"
-    },
-    {
-      "id": "14de1aaf-ef2e-4163-839a-72085150e6b3",
-      "title": "Bottle Stack Flaschen- Organizer, 2er Set",
-      "brand": null,
-      "price": "4.99 €",
-      "old_price": "6.99 €",
-      "discount": "-2€",
-      "price_per_unit": null,
-      "period": "2026-12-14 - 2026-12-20"
-    },
-    {
-      "id": "13420828-63cf-4f8d-8f47-df71d8cb8ad7",
-      "title": "SANSIBAR Hot-Stone-Set",
-      "brand": "SANSIBAR",
-      "price": "12.49 €",
-      "old_price": "14.99 €",
-      "discount": "Ab 2 Stück",
-      "price_per_unit": null,
-      "period": "2026-12-07 - 2026-12-20"
-    },
-    {
-      "id": "afd3d007-6a44-4110-9129-0eb3d2e26158",
-      "title": "Verschlussfix Bohrlochfüller",
-      "brand": "VERSCHLUSSFIX",
-      "price": "3.99 €",
-      "old_price": "4.99 €",
-      "discount": "Ab 2 Stück",
-      "price_per_unit": null,
-      "period": "2026-12-07 - 2026-12-20"
-    },
-    {
-      "id": "0e82709d-4130-4851-8a0d-e24281fef5dd",
-      "title": "EVOLOXX Wandfarbe, 4,5l, weiß",
-      "brand": "EVOLOXX",
-      "price": "49.99 €",
-      "old_price": "89.99 €",
-      "discount": "-44%",
-      "price_per_unit": null,
-      "period": "2026-12-07 - 2026-12-20"
     },
     {
       "id": "210546cf-5218-4d53-94a7-939c42508a93",
