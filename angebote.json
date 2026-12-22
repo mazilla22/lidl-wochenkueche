@@ -1,8 +1,8 @@
 {
   "store": "Lichtenrade",
   "store_id": "DE7395",
-  "updated": "2026-12-21T12:51:11.168524+00:00",
-  "count": 62,
+  "updated": "2026-12-22T12:33:29.013941+00:00",
+  "count": 68,
   "offers": [
     {
       "id": "221b147e-9315-4a55-a05b-555bfb010d9e",
@@ -185,6 +185,16 @@
       "period": "2026-12-20 - 2026-12-26"
     },
     {
+      "id": "868668d3-a65f-46e1-9f18-28ca8be02530",
+      "title": "Milbona Schlagsahne",
+      "brand": "MILBONA",
+      "price": "0.69 €",
+      "old_price": "0.89 €",
+      "discount": "-22%",
+      "price_per_unit": "1 kg = 3.45",
+      "period": "2026-12-23 - 2026-12-26"
+    },
+    {
       "id": "53a0719a-f991-4aed-8ce5-8436dfbee26a",
       "title": "Dulano Bockwurst",
       "brand": "DULANO",
@@ -315,6 +325,16 @@
       "period": "2026-12-16 - 2026-12-22"
     },
     {
+      "id": "71bc97ed-a078-4c79-87ba-90e1e02857c8",
+      "title": "Dr. Oetker Ristorante Pizza/Bistro Flammkuchen",
+      "brand": "DR. OETKER",
+      "price": "3.79 €",
+      "old_price": "6.78 €",
+      "discount": "-44%",
+      "price_per_unit": "1 kg = 4.62/4.86/5.26/5.49/5.92/7.15",
+      "period": "2026-12-23 - 2026-12-26"
+    },
+    {
       "id": "cc259423-c6f3-46b8-a336-a3745bd42ea0",
       "title": "Dr. Oetker Bistro Baguette",
       "brand": "DR. OETKER",
@@ -353,6 +373,36 @@
       "discount": "-20%",
       "price_per_unit": "1 kg = 24.94/26.60/36.27/39.90",
       "period": "2026-12-16 - 2026-12-24"
+    },
+    {
+      "id": "4256b60c-fea1-455d-883d-3021cde04538",
+      "title": "auf alle Cien Artikel",
+      "brand": "CIEN",
+      "price": "-15%",
+      "old_price": "-",
+      "discount": "Spare",
+      "price_per_unit": null,
+      "period": "2026-12-23 - 2026-12-26"
+    },
+    {
+      "id": "0d87f8d3-6ca8-40d0-8f98-a462617808a0",
+      "title": "NIXE MSC Thunfisch Filets",
+      "brand": "NIXE",
+      "price": "0.99 €",
+      "old_price": "1.29 €",
+      "discount": "-23%",
+      "price_per_unit": "1 kg = 5.08/5.35",
+      "period": "2026-12-23 - 2026-12-26"
+    },
+    {
+      "id": "ee7eba84-bbea-470a-99e1-3244f1d470e5",
+      "title": "Lätta Original",
+      "brand": "LÄTTA",
+      "price": "1.29 €",
+      "old_price": "2.29 €",
+      "discount": "-43%",
+      "price_per_unit": "1 kg = 2.87",
+      "period": "2026-12-23 - 2026-12-26"
     },
     {
       "id": "d4c6bf76-0504-433f-b2cf-224a80182047",
@@ -425,16 +475,6 @@
       "period": "2026-12-16 - 2026-12-24"
     },
     {
-      "id": "2879769c-db01-4845-ad92-94e5ae79f769",
-      "title": "J.D.GROSS Schokolierte Früchte",
-      "brand": "J.D.GROSS",
-      "price": "2.49 €",
-      "old_price": "2.99 €",
-      "discount": "-16%",
-      "price_per_unit": "1 kg = 12.45",
-      "period": "2026-12-15 - 2026-12-21"
-    },
-    {
       "id": "f245e5ee-da09-496f-b759-5ff2c8d81560",
       "title": "Mila's World Katzenstreu",
       "brand": "MILA'S WORLD",
@@ -483,6 +523,16 @@
       "discount": "-10%",
       "price_per_unit": "1 kg = 17.95",
       "period": "2026-12-20 - 2026-12-26"
+    },
+    {
+      "id": "1e41ed30-5a40-4355-bc03-f3a3d91f70db",
+      "title": "Cien Ionen-Haartrockner mit KI-Funktion",
+      "brand": "CIEN",
+      "price": "33.33 €",
+      "old_price": "49.99 €",
+      "discount": "-33%",
+      "price_per_unit": null,
+      "period": "2026-12-23 - 2026-12-30"
     },
     {
       "id": "47550020-7e04-4315-bb43-762ab3097e22",
@@ -543,6 +593,16 @@
       "discount": "Spare",
       "price_per_unit": null,
       "period": "2026-12-21 - 2026-12-27"
+    },
+    {
+      "id": "3dd6b7ce-5ed5-4215-936d-5fdcff6fbcda",
+      "title": "Verschlussfix Bohrlochfüller",
+      "brand": "VERSCHLUSSFIX",
+      "price": "3.99 €",
+      "old_price": "4.99 €",
+      "discount": "Ab 2 Stück",
+      "price_per_unit": null,
+      "period": "2026-12-21 - 2027-01-03"
     },
     {
       "id": "e1f2e0df-0446-40fd-8e17-0bfbec0a4b2d",
