@@ -1,8 +1,8 @@
 {
   "store": "Lichtenrade",
   "store_id": "DE7395",
-  "updated": "2026-12-22T12:33:29.013941+00:00",
-  "count": 68,
+  "updated": "2026-12-23T12:08:28.108340+00:00",
+  "count": 71,
   "offers": [
     {
       "id": "221b147e-9315-4a55-a05b-555bfb010d9e",
@@ -52,16 +52,6 @@
       "old_price": "1.49 €",
       "discount": "-53%",
       "price_per_unit": "1 l = 1.73",
-      "period": "2026-12-20 - 2026-12-26"
-    },
-    {
-      "id": "d6562c33-87e6-4df9-97a4-6e3e22444940",
-      "title": "Cherrytomaten",
-      "brand": null,
-      "price": "0.99 €",
-      "old_price": "1.49 €",
-      "discount": "-33%",
-      "price_per_unit": "1 kg = 3.96",
       "period": "2026-12-20 - 2026-12-26"
     },
     {
@@ -115,6 +105,16 @@
       "period": "2026-12-20 - 2026-12-26"
     },
     {
+      "id": "5a9add73-8c8e-4d70-8afa-56660e82ed42",
+      "title": "Weihnachtsstrauß",
+      "brand": null,
+      "price": "8.99 €",
+      "old_price": "9.99 €",
+      "discount": "-10%",
+      "price_per_unit": null,
+      "period": "2026-12-23 - 2026-12-26"
+    },
+    {
       "id": "8b229c6d-656e-4565-b4aa-cbb41e93dd14",
       "title": "Glücksfeder",
       "brand": null,
@@ -132,7 +132,7 @@
       "old_price": "3.49 €",
       "discount": "-20%",
       "price_per_unit": null,
-      "period": "2026-11-08 - 2026-12-24"
+      "period": "2026-11-08 - 2026-12-31"
     },
     {
       "id": "ab3f1853-9cba-46cb-8b55-b0abd4277501",
@@ -192,6 +192,16 @@
       "old_price": "0.89 €",
       "discount": "-22%",
       "price_per_unit": "1 kg = 3.45",
+      "period": "2026-12-23 - 2026-12-26"
+    },
+    {
+      "id": "f72e953f-6e46-4934-9b1b-7c86482b860c",
+      "title": "Weihenstephan Butter",
+      "brand": null,
+      "price": "0.88 €",
+      "old_price": "2.89 €",
+      "discount": "-69%",
+      "price_per_unit": "1 kg = 3.52",
       "period": "2026-12-23 - 2026-12-26"
     },
     {
@@ -315,16 +325,6 @@
       "period": "2026-12-20 - 2026-12-26"
     },
     {
-      "id": "70e99f03-748c-4690-b61f-415d87d9c7a2",
-      "title": "Deluxe Tiramisu",
-      "brand": "DELUXE",
-      "price": "2.49 €",
-      "old_price": "2.99 €",
-      "discount": "-16%",
-      "price_per_unit": "1 kg = 4.98",
-      "period": "2026-12-16 - 2026-12-22"
-    },
-    {
       "id": "71bc97ed-a078-4c79-87ba-90e1e02857c8",
       "title": "Dr. Oetker Ristorante Pizza/Bistro Flammkuchen",
       "brand": "DR. OETKER",
@@ -395,6 +395,26 @@
       "period": "2026-12-23 - 2026-12-26"
     },
     {
+      "id": "6ff99ed1-f452-4809-96d7-99af7f83f45c",
+      "title": "Ritter Sport",
+      "brand": "RITTER SPORT",
+      "price": "1.69 €",
+      "old_price": "2.29 €",
+      "discount": "-26%",
+      "price_per_unit": "1 kg = 16.90",
+      "period": "2026-12-23 - 2026-12-26"
+    },
+    {
+      "id": "376706e3-675a-40e0-ad86-98a0292846f3",
+      "title": "Celebrations",
+      "brand": null,
+      "price": "2.22 €",
+      "old_price": "4.49 €",
+      "discount": "-50%",
+      "price_per_unit": "1 kg = 12.83",
+      "period": "2026-12-23 - 2026-12-26"
+    },
+    {
       "id": "ee7eba84-bbea-470a-99e1-3244f1d470e5",
       "title": "Lätta Original",
       "brand": "LÄTTA",
@@ -402,6 +422,16 @@
       "old_price": "2.29 €",
       "discount": "-43%",
       "price_per_unit": "1 kg = 2.87",
+      "period": "2026-12-23 - 2026-12-26"
+    },
+    {
+      "id": "4242df56-862c-4d07-b3a9-38214d7d7231",
+      "title": "auf alle Cien Artikel",
+      "brand": "CIEN",
+      "price": "-15%",
+      "old_price": "-",
+      "discount": "Spare",
+      "price_per_unit": null,
       "period": "2026-12-23 - 2026-12-26"
     },
     {
