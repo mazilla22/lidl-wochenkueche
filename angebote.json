@@ -1,8 +1,8 @@
 {
   "store": "Lichtenrade",
   "store_id": "DE7395",
-  "updated": "2026-12-23T12:08:28.108340+00:00",
-  "count": 71,
+  "updated": "2026-12-24T12:18:16.760167+00:00",
+  "count": 70,
   "offers": [
     {
       "id": "221b147e-9315-4a55-a05b-555bfb010d9e",
@@ -53,6 +53,16 @@
       "discount": "-53%",
       "price_per_unit": "1 l = 1.73",
       "period": "2026-12-20 - 2026-12-26"
+    },
+    {
+      "id": "bb4ab5f2-44d1-4345-8f42-c2ecc1413cd2",
+      "title": "Petersilie",
+      "brand": null,
+      "price": "1.19 €",
+      "old_price": "1.49 €",
+      "discount": "-20%",
+      "price_per_unit": "",
+      "period": "2026-12-24 - 2026-12-26"
     },
     {
       "id": "c8cedb2d-bee0-4e25-9330-998941c7c824",
@@ -118,9 +128,9 @@
       "id": "8b229c6d-656e-4565-b4aa-cbb41e93dd14",
       "title": "Glücksfeder",
       "brand": null,
-      "price": "2.79 €",
+      "price": "3.99 €",
       "old_price": "4.99 €",
-      "discount": "-44%",
+      "discount": "-20%",
       "price_per_unit": null,
       "period": "2026-12-20 - 2026-12-26"
     },
@@ -645,26 +655,6 @@
       "period": "2026-12-20 - 2026-12-26"
     },
     {
-      "id": "5b93e6c7-b6f0-4d84-9b52-af754d9dd10d",
-      "title": "Crelando Malkoffer",
-      "brand": "CRELANDO",
-      "price": "29.99 €",
-      "old_price": "39.99 €",
-      "discount": "-25%",
-      "price_per_unit": null,
-      "period": "2026-12-17 - 2026-12-23"
-    },
-    {
-      "id": "93ea669f-5b6c-438b-a0b7-0a66238480b1",
-      "title": "Akku-Maniküre-Pediküre-Set",
-      "brand": "CIEN BEAUTY",
-      "price": "12.99 €",
-      "old_price": "17.99 €",
-      "discount": "-27%",
-      "price_per_unit": null,
-      "period": "2026-12-17 - 2026-12-23"
-    },
-    {
       "id": "210546cf-5218-4d53-94a7-939c42508a93",
       "title": "PARKSIDE Maler-Renoviersortiment",
       "brand": "PARKSIDE",
@@ -672,7 +662,7 @@
       "old_price": "2 €",
       "discount": "Ab 3 Stück/Sets",
       "price_per_unit": null,
-      "period": "2026-12-07 - 2026-12-27"
+      "period": "2026-12-07 - 2027-01-03"
     },
     {
       "id": "50e86060-5de4-469a-b2c5-1b5245b078ca",
@@ -682,7 +672,7 @@
       "old_price": "6.99 €",
       "discount": "Ab 2 Stück/Sets",
       "price_per_unit": null,
-      "period": "2026-11-25 - 2026-12-27"
+      "period": "2026-11-25 - 2027-01-03"
     },
     {
       "id": "d5bf76c8-36a6-4ed3-be79-d9180788645c",
@@ -692,7 +682,7 @@
       "old_price": "2 €",
       "discount": "Ab 3 Stück",
       "price_per_unit": null,
-      "period": "2026-11-16 - 2026-12-27"
+      "period": "2026-11-16 - 2027-01-03"
     },
     {
       "id": "4fa03dcd-49b7-4c4e-a9e1-ba9e92b0d4d5",
@@ -702,7 +692,7 @@
       "old_price": "2 €",
       "discount": "Ab 3 Stück",
       "price_per_unit": null,
-      "period": "2026-08-17 - 2026-12-27"
+      "period": "2026-08-17 - 2027-01-03"
     },
     {
       "id": "45b1ca7b-8639-453d-aad0-93e7555be610",
@@ -712,7 +702,7 @@
       "old_price": "-",
       "discount": "Ab 3 Stück/Sets",
       "price_per_unit": null,
-      "period": "2026-08-13 - 2026-12-27"
+      "period": "2026-08-13 - 2027-01-03"
     }
   ]
 }
