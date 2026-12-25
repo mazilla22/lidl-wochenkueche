@@ -1,8 +1,8 @@
 {
   "store": "Lichtenrade",
   "store_id": "DE7395",
-  "updated": "2026-12-24T12:18:16.760167+00:00",
-  "count": 70,
+  "updated": "2026-12-25T12:02:25.517479+00:00",
+  "count": 65,
   "offers": [
     {
       "id": "221b147e-9315-4a55-a05b-555bfb010d9e",
@@ -163,16 +163,6 @@
       "discount": "-25%",
       "price_per_unit": "1 kg = 1.97",
       "period": "2026-12-20 - 2026-12-26"
-    },
-    {
-      "id": "e69f2d74-0f57-4532-aab4-2dcc6685714a",
-      "title": "Metzgerfrisch Frische junge Ente",
-      "brand": "METZGERFRISCH",
-      "price": "7.98 €",
-      "old_price": "10.98 €",
-      "discount": "-27%",
-      "price_per_unit": "1 kg = 3.99",
-      "period": "2026-12-21 - 2026-12-24"
     },
     {
       "id": "b159377e-589e-442b-9808-87b6866615dc",
@@ -355,36 +345,6 @@
       "period": "2026-12-20 - 2026-12-26"
     },
     {
-      "id": "83469449-5c68-4fc9-88d5-909a2774f467",
-      "title": "Deluxe Australische Lammfilets",
-      "brand": "DELUXE",
-      "price": "9.99 €",
-      "old_price": "12.99 €",
-      "discount": "-23%",
-      "price_per_unit": "1 kg = 24.98",
-      "period": "2026-12-20 - 2026-12-24"
-    },
-    {
-      "id": "43046c5f-96d0-437b-aed4-df82903dbdd5",
-      "title": "Deluxe Mini Sahne Dessert",
-      "brand": "DELUXE",
-      "price": "3.99 €",
-      "old_price": "4.99 €",
-      "discount": "-20%",
-      "price_per_unit": "1 kg = 32.18",
-      "period": "2026-12-16 - 2026-12-24"
-    },
-    {
-      "id": "ac65861c-e49d-4e8f-b2cf-7045235440e8",
-      "title": "Deluxe Törtchen",
-      "brand": "DELUXE",
-      "price": "3.99 €",
-      "old_price": "4.99 €",
-      "discount": "-20%",
-      "price_per_unit": "1 kg = 24.94/26.60/36.27/39.90",
-      "period": "2026-12-16 - 2026-12-24"
-    },
-    {
       "id": "4256b60c-fea1-455d-883d-3021cde04538",
       "title": "auf alle Cien Artikel",
       "brand": "CIEN",
@@ -503,16 +463,6 @@
       "discount": "-40%",
       "price_per_unit": "1 kg = 10.82",
       "period": "2026-12-17 - 2026-12-26"
-    },
-    {
-      "id": "0c727d1d-870a-4af7-93bd-c0f135910f00",
-      "title": "Kania Wildgerichte",
-      "brand": "KANIA",
-      "price": "4.49 €",
-      "old_price": "4.99 €",
-      "discount": "-10%",
-      "price_per_unit": "1 kg = 11.23",
-      "period": "2026-12-16 - 2026-12-24"
     },
     {
       "id": "f245e5ee-da09-496f-b759-5ff2c8d81560",
