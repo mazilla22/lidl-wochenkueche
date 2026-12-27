@@ -1,138 +1,88 @@
 {
   "store": "Lichtenrade",
   "store_id": "DE7395",
-  "updated": "2026-12-26T11:34:27.280825+00:00",
-  "count": 65,
+  "updated": "2026-12-27T11:41:41.306442+00:00",
+  "count": 39,
   "offers": [
     {
-      "id": "221b147e-9315-4a55-a05b-555bfb010d9e",
-      "title": "Volvic Naturelle",
-      "brand": "VOLVIC",
-      "price": "0.49 €",
-      "old_price": "1.35 €",
-      "discount": "-63%",
-      "price_per_unit": "1 l = 0.33",
-      "period": "2026-12-20 - 2026-12-26"
-    },
-    {
-      "id": "dc0950f3-d9fb-49b4-8b9b-3b900fd8f8cf",
-      "title": "Milka Schokolade",
-      "brand": "MILKA",
-      "price": "2.49 €",
+      "id": "966cfbe3-9e0b-4552-9e16-966dd9241aee",
+      "title": "Gustavo Gusto Steinofenpizza",
+      "brand": "GUSTAVO GUSTO",
+      "price": "3.49 €",
       "old_price": "4.99 €",
-      "discount": "-50%",
-      "price_per_unit": "1 kg = 8.30/9.02/9.05/9.96",
-      "period": "2026-12-20 - 2026-12-26"
+      "discount": "-30%",
+      "price_per_unit": "1 kg = 7.27/7.51/7.59/7.67/7.76/8.51",
+      "period": "2026-12-27 - 2027-01-02"
     },
     {
-      "id": "cad0509b-a0a4-4aaf-b950-17dbc86040fa",
-      "title": "LEERDAMMER Original/Caractère",
-      "brand": "LEERDAMMER",
-      "price": "2.39 €",
-      "old_price": "4.99 €",
-      "discount": "-52%",
-      "price_per_unit": "1 kg = 9.19/10.62",
-      "period": "2026-12-20 - 2026-12-26"
-    },
-    {
-      "id": "0e0a3321-e477-4d6f-b030-183552c3c15c",
-      "title": "Barilla Pasta La Collezione",
-      "brand": "BARILLA",
-      "price": "1.11 €",
-      "old_price": "2.49 €",
-      "discount": "-55%",
-      "price_per_unit": "1 kg = 2.22/2.78",
-      "period": "2026-12-20 - 2026-12-26"
-    },
-    {
-      "id": "a15bc98a-de6e-4a69-a29d-cb30db5da785",
-      "title": "Müller Müllermilch",
-      "brand": "MÜLLER",
-      "price": "0.69 €",
-      "old_price": "1.49 €",
-      "discount": "-53%",
-      "price_per_unit": "1 l = 1.73",
-      "period": "2026-12-20 - 2026-12-26"
-    },
-    {
-      "id": "bb4ab5f2-44d1-4345-8f42-c2ecc1413cd2",
-      "title": "Petersilie",
+      "id": "5430ee71-351b-4e1b-848e-62d93e01441d",
+      "title": "PICK UP!",
       "brand": null,
-      "price": "1.19 €",
-      "old_price": "1.49 €",
-      "discount": "-20%",
-      "price_per_unit": "",
-      "period": "2026-12-24 - 2026-12-26"
+      "price": "1.79 €",
+      "old_price": "3.29 €",
+      "discount": "-45%",
+      "price_per_unit": "1 kg = 12.79",
+      "period": "2026-12-27 - 2027-01-02"
     },
     {
-      "id": "c8cedb2d-bee0-4e25-9330-998941c7c824",
-      "title": "Deutscher Chinakohl, lose",
+      "id": "1908ab5e-0ea0-4ec4-93c3-288aacca1142",
+      "title": "Red Bull Pack",
+      "brand": "RED BULL",
+      "price": "17.99 €",
+      "old_price": "29.8 €",
+      "discount": "-39%",
+      "price_per_unit": "1 l = 3.00",
+      "period": "2026-12-27 - 2027-01-02"
+    },
+    {
+      "id": "6aafbd70-69f3-4d89-91ac-85e0d199c1ce",
+      "title": "auf alle Snack Day Artikel",
+      "brand": "SNACK DAY",
+      "price": "-15%",
+      "old_price": "-",
+      "discount": "Spare",
+      "price_per_unit": null,
+      "period": "2026-12-27 - 2027-01-02"
+    },
+    {
+      "id": "21059b30-601e-4739-829b-40c50a95dd14",
+      "title": "Grüne Paprika",
       "brand": null,
-      "price": "1.29 €/kg",
-      "old_price": "1.49 €/kg",
-      "discount": "-13%",
-      "price_per_unit": "kg-Preis",
-      "period": "2026-12-20 - 2026-12-26"
+      "price": "1.29 €",
+      "old_price": "1.99 €",
+      "discount": "-35%",
+      "price_per_unit": "1 kg = 6.45",
+      "period": "2026-12-27 - 2027-01-02"
     },
     {
-      "id": "5f14b3d1-35ba-47ff-9522-8cc92508a5f0",
-      "title": "Feldsalat",
-      "brand": null,
-      "price": "0.95 €",
-      "old_price": "1.19 €",
-      "discount": "-20%",
-      "price_per_unit": "1 kg = 6.33",
-      "period": "2026-12-20 - 2026-12-26"
-    },
-    {
-      "id": "e6e567b9-8a19-4706-83ed-50a3f6a9a51b",
+      "id": "85c28c42-b87f-4304-a7ba-455b16488ae7",
       "title": "Ananas, lose",
       "brand": null,
       "price": "1.29 €/kg",
       "old_price": "1.49 €/kg",
       "discount": "-13%",
       "price_per_unit": "kg-Preis",
-      "period": "2026-12-20 - 2026-12-26"
+      "period": "2026-12-27 - 2027-01-02"
     },
     {
-      "id": "4219bae6-2003-407f-8d66-ef6f5cc3123f",
-      "title": "Fairtrade Passionsfrucht",
-      "brand": "FAIRTRADE",
-      "price": "1.99 €",
-      "old_price": "2.69 €",
-      "discount": "-26%",
-      "price_per_unit": null,
-      "period": "2026-12-20 - 2026-12-26"
-    },
-    {
-      "id": "e88a22fb-25e7-409d-ac2a-39538b5e7fa1",
-      "title": "Rote Honigpomelo, lose",
+      "id": "e47710da-99f1-4403-a68b-fa42b793a511",
+      "title": "Nektarinen, lose",
       "brand": null,
-      "price": "1.79 €/kg",
-      "old_price": "2.49 €/kg",
-      "discount": "-28%",
-      "price_per_unit": "1 kg = 1.79",
-      "period": "2026-12-20 - 2026-12-26"
+      "price": "4.99 €/kg",
+      "old_price": "5.49 €/kg",
+      "discount": "-9%",
+      "price_per_unit": "kg-Preis",
+      "period": "2026-12-27 - 2027-01-02"
     },
     {
-      "id": "5a9add73-8c8e-4d70-8afa-56660e82ed42",
-      "title": "Weihnachtsstrauß",
+      "id": "4290fc7c-813e-4c34-be1b-a976bb0b8650",
+      "title": "Datteln \"Deglet Nour\"",
       "brand": null,
-      "price": "8.99 €",
-      "old_price": "9.99 €",
-      "discount": "-10%",
-      "price_per_unit": null,
-      "period": "2026-12-23 - 2026-12-26"
-    },
-    {
-      "id": "8b229c6d-656e-4565-b4aa-cbb41e93dd14",
-      "title": "Glücksfeder",
-      "brand": null,
-      "price": "3.99 €",
-      "old_price": "4.99 €",
-      "discount": "-20%",
-      "price_per_unit": null,
-      "period": "2026-12-20 - 2026-12-26"
+      "price": "4.99 €",
+      "old_price": "5.99 €",
+      "discount": "-16%",
+      "price_per_unit": "1 kg = 4.99",
+      "period": "2026-12-27 - 2027-01-02"
     },
     {
       "id": "a550ea3f-2db1-4773-ab1b-c7024daeb5c8",
@@ -145,374 +95,174 @@
       "period": "2026-11-08 - 2026-12-31"
     },
     {
-      "id": "ab3f1853-9cba-46cb-8b55-b0abd4277501",
-      "title": "Apfeltasche",
+      "id": "e7cf8cf5-c80e-483b-9ae1-b22268117300",
+      "title": "Schoko Donut mit Schokostreusel",
       "brand": null,
-      "price": "1.38 €",
+      "price": "1.18 €",
       "old_price": "-",
       "discount": "2+1",
       "price_per_unit": null,
-      "period": "2026-12-20 - 2026-12-26"
+      "period": "2026-12-27 - 2027-01-02"
     },
     {
-      "id": "546b1796-1d69-4329-8a9c-358004e2f717",
-      "title": "Bauernbaguette",
+      "id": "5b3b95ee-e851-4d36-bedc-083529b17282",
+      "title": "Ciabatta",
       "brand": null,
       "price": "0.59 €",
       "old_price": "0.79 €",
       "discount": "-25%",
       "price_per_unit": "1 kg = 1.97",
-      "period": "2026-12-20 - 2026-12-26"
+      "period": "2026-12-27 - 2027-01-02"
     },
     {
-      "id": "b159377e-589e-442b-9808-87b6866615dc",
-      "title": "Metzgerfrisch Frische Hähnchen-Oberkeulen",
+      "id": "c0e0abe3-5df2-476a-be9d-5994e5dd50db",
+      "title": "Metzgerfrisch Südamerikanisches Rinder-Steak",
       "brand": "METZGERFRISCH",
-      "price": "2.22 €",
-      "old_price": "3.49 €",
-      "discount": "-36%",
-      "price_per_unit": "1 kg = 3.70",
-      "period": "2026-12-20 - 2026-12-26"
-    },
-    {
-      "id": "8ca50308-cd08-43ce-8b57-9405abd69c03",
-      "title": "Fischerstolz Ganze Lachsforelle",
-      "brand": null,
-      "price": "7.77 €/kg",
-      "old_price": "11.99 €/kg",
-      "discount": "-35%",
-      "price_per_unit": "1 kg = 7.77",
-      "period": "2026-12-20 - 2026-12-26"
-    },
-    {
-      "id": "868668d3-a65f-46e1-9f18-28ca8be02530",
-      "title": "Milbona Schlagsahne",
-      "brand": "MILBONA",
-      "price": "0.69 €",
-      "old_price": "0.89 €",
-      "discount": "-22%",
-      "price_per_unit": "1 kg = 3.45",
-      "period": "2026-12-23 - 2026-12-26"
-    },
-    {
-      "id": "f72e953f-6e46-4934-9b1b-7c86482b860c",
-      "title": "Weihenstephan Butter",
-      "brand": null,
-      "price": "0.88 €",
-      "old_price": "2.89 €",
-      "discount": "-69%",
-      "price_per_unit": "1 kg = 3.52",
-      "period": "2026-12-23 - 2026-12-26"
-    },
-    {
-      "id": "53a0719a-f991-4aed-8ce5-8436dfbee26a",
-      "title": "Dulano Bockwurst",
-      "brand": "DULANO",
-      "price": "2.99 €",
-      "old_price": "3.89 €",
-      "discount": "-23%",
-      "price_per_unit": "1 kg = 5.98",
-      "period": "2026-12-20 - 2026-12-26"
-    },
-    {
-      "id": "94b5ebc0-18c6-4e0b-9985-7d2be478f34f",
-      "title": "Walter Popps Beilagensalate",
-      "brand": null,
-      "price": "1.49 €",
-      "old_price": "2.49 €",
-      "discount": "-40%",
-      "price_per_unit": "1 kg = 3.73",
-      "period": "2026-12-20 - 2026-12-26"
-    },
-    {
-      "id": "fac76845-b65c-407c-8b0d-c3a79fa8aef7",
-      "title": "Dulano Delikatess Wiener Würstchen",
-      "brand": "DULANO",
-      "price": "5.29 €",
-      "old_price": "6.49 €",
-      "discount": "-18%",
-      "price_per_unit": "1 kg = 5.29",
-      "period": "2026-12-20 - 2026-12-26"
-    },
-    {
-      "id": "6d5c6eb7-d4f1-4e8f-9bfd-728f7a845493",
-      "title": "Dulano Delikatess Mini Wiener",
-      "brand": "DULANO",
-      "price": "1.89 €",
-      "old_price": "2.39 €",
+      "price": "13.99 €/kg",
+      "old_price": "17.49 €/kg",
       "discount": "-20%",
-      "price_per_unit": "1 kg = 5.91",
-      "period": "2026-12-20 - 2026-12-26"
+      "price_per_unit": "1 kg = 13.99",
+      "period": "2026-12-27 - 2027-01-02"
     },
     {
-      "id": "c828f6bc-0309-41c4-bb34-9d29636c51f5",
-      "title": "Dulano Bockwurst",
-      "brand": "DULANO",
-      "price": "2.79 €",
-      "old_price": "3.49 €",
-      "discount": "-20%",
-      "price_per_unit": "1 kg = 5.58",
-      "period": "2026-12-20 - 2026-12-26"
-    },
-    {
-      "id": "1dcc5a54-7d09-4135-abe3-86756ce90993",
-      "title": "Dulano Delikatess Wiener Würstchen",
-      "brand": "DULANO",
-      "price": "2.29 €",
-      "old_price": "2.89 €",
-      "discount": "-20%",
-      "price_per_unit": "1 kg = 5.73",
-      "period": "2026-12-20 - 2026-12-26"
-    },
-    {
-      "id": "a3a5823c-8289-4063-ae99-b726b86bf95a",
-      "title": "LE RUSTIQUE Raclettekäse",
-      "brand": "LE RUSTIQUE",
-      "price": "3.99 €",
-      "old_price": "4.44 €",
-      "discount": "-10%",
-      "price_per_unit": "1 kg = 9.98/11.08",
-      "period": "2026-12-20 - 2026-12-26"
-    },
-    {
-      "id": "9665c516-ce43-4e4a-927d-9113a16a35d1",
-      "title": "Rügenwalder Mühle Veganes/Vegetarisches Sortiment",
-      "brand": "RÜGENWALDER MÜHLE",
-      "price": "2.49 €",
-      "old_price": "3.29 €",
-      "discount": "-24%",
-      "price_per_unit": "1 kg = 12.45/13.11/13.83",
-      "period": "2026-12-20 - 2026-12-26"
-    },
-    {
-      "id": "ef6b9d17-9bc9-4aaf-a5a2-563fcde23f11",
-      "title": "Bürger Orig. Schwä. Maultaschen",
-      "brand": "BÜRGER",
-      "price": "1.69 €",
-      "old_price": "2.29 €",
-      "discount": "-26%",
-      "price_per_unit": "1 kg = 4.69/5.63",
-      "period": "2026-12-20 - 2026-12-26"
-    },
-    {
-      "id": "d0636663-5ef4-4744-b55c-c367a1ef6f47",
-      "title": "Chef Select Herzhafte Salate",
-      "brand": "CHEF SELECT",
-      "price": "1.79 €",
-      "old_price": "2.29 €",
-      "discount": "-21%",
-      "price_per_unit": "1 kg = 1.79/1.99",
-      "period": "2026-12-20 - 2026-12-26"
-    },
-    {
-      "id": "bb254760-17f1-420a-afcc-f57dcab25e37",
-      "title": "Dulano Delikatess Geflügel-Wiener",
-      "brand": "DULANO",
-      "price": "2.19 €",
-      "old_price": "2.49 €",
-      "discount": "-12%",
-      "price_per_unit": "1 kg = 7.30",
-      "period": "2026-12-20 - 2026-12-26"
-    },
-    {
-      "id": "70cdf5af-37e3-4fd1-84bc-07333d1e4d38",
-      "title": "Dulano Knacker/Krakauer",
-      "brand": "DULANO",
-      "price": "4.99 €",
-      "old_price": "6.49 €",
-      "discount": "-23%",
-      "price_per_unit": "1 kg = 4.99",
-      "period": "2026-12-20 - 2026-12-26"
-    },
-    {
-      "id": "71bc97ed-a078-4c79-87ba-90e1e02857c8",
-      "title": "Dr. Oetker Ristorante Pizza/Bistro Flammkuchen",
-      "brand": "DR. OETKER",
-      "price": "3.79 €",
-      "old_price": "6.78 €",
-      "discount": "-44%",
-      "price_per_unit": "1 kg = 4.62/4.86/5.26/5.49/5.92/7.15",
-      "period": "2026-12-23 - 2026-12-26"
-    },
-    {
-      "id": "cc259423-c6f3-46b8-a336-a3745bd42ea0",
-      "title": "Dr. Oetker Bistro Baguette",
-      "brand": "DR. OETKER",
-      "price": "2.79 €",
-      "old_price": "4.38 €",
-      "discount": "-36%",
-      "price_per_unit": "1 kg = 5.58",
-      "period": "2026-12-20 - 2026-12-26"
-    },
-    {
-      "id": "4256b60c-fea1-455d-883d-3021cde04538",
-      "title": "auf alle Cien Artikel",
-      "brand": "CIEN",
-      "price": "-15%",
-      "old_price": "-",
-      "discount": "Spare",
-      "price_per_unit": null,
-      "period": "2026-12-23 - 2026-12-26"
-    },
-    {
-      "id": "0d87f8d3-6ca8-40d0-8f98-a462617808a0",
-      "title": "NIXE MSC Thunfisch Filets",
-      "brand": "NIXE",
-      "price": "0.99 €",
-      "old_price": "1.29 €",
-      "discount": "-23%",
-      "price_per_unit": "1 kg = 5.08/5.35",
-      "period": "2026-12-23 - 2026-12-26"
-    },
-    {
-      "id": "6ff99ed1-f452-4809-96d7-99af7f83f45c",
-      "title": "Ritter Sport",
-      "brand": "RITTER SPORT",
-      "price": "1.69 €",
-      "old_price": "2.29 €",
-      "discount": "-26%",
-      "price_per_unit": "1 kg = 16.90",
-      "period": "2026-12-23 - 2026-12-26"
-    },
-    {
-      "id": "376706e3-675a-40e0-ad86-98a0292846f3",
-      "title": "Celebrations",
-      "brand": null,
-      "price": "2.22 €",
-      "old_price": "4.49 €",
-      "discount": "-50%",
-      "price_per_unit": "1 kg = 12.83",
-      "period": "2026-12-23 - 2026-12-26"
-    },
-    {
-      "id": "ee7eba84-bbea-470a-99e1-3244f1d470e5",
-      "title": "Lätta Original",
-      "brand": "LÄTTA",
-      "price": "1.29 €",
-      "old_price": "2.29 €",
-      "discount": "-43%",
-      "price_per_unit": "1 kg = 2.87",
-      "period": "2026-12-23 - 2026-12-26"
-    },
-    {
-      "id": "4242df56-862c-4d07-b3a9-38214d7d7231",
-      "title": "auf alle Cien Artikel",
-      "brand": "CIEN",
-      "price": "-15%",
-      "old_price": "-",
-      "discount": "Spare",
-      "price_per_unit": null,
-      "period": "2026-12-23 - 2026-12-26"
-    },
-    {
-      "id": "d4c6bf76-0504-433f-b2cf-224a80182047",
-      "title": "Spätlese Prädikatswein, Weißwein, süß",
-      "brand": null,
-      "price": "1.99 €",
-      "old_price": "2.69 €",
-      "discount": "-26%",
-      "price_per_unit": "1 l = 2.65",
-      "period": "2026-12-20 - 2026-12-26"
-    },
-    {
-      "id": "7478d911-6083-4ed2-8f39-3714aa39be6c",
-      "title": "Junge Winzer Spätburgunder, Rotwein, trocken",
-      "brand": "JUNGE WINZER",
-      "price": "4.99 €",
-      "old_price": "5.99 €",
+      "id": "c61a016b-86c8-4818-8fdd-5924d44af922",
+      "title": "METZGERFRISCH Frische Puten-Brustschnitzel",
+      "brand": "METZGERFRISCH",
+      "price": "4.69 €",
+      "old_price": "5.59 €",
       "discount": "-16%",
-      "price_per_unit": "1 l = 6.65",
-      "period": "2026-12-20 - 2026-12-26"
+      "price_per_unit": "1 kg = 9.38",
+      "period": "2026-12-27 - 2027-01-02"
     },
     {
-      "id": "836e9e12-4016-4e4e-b274-29678999b471",
-      "title": "Doppio Selone Primitivo Puglia, Rotwein, halbtrocken",
-      "brand": null,
-      "price": "2.79 €",
-      "old_price": "3.69 €",
-      "discount": "-24%",
-      "price_per_unit": "1 l = 3.72",
-      "period": "2026-12-20 - 2026-12-26"
+      "id": "768d89e0-b8dd-4b49-8550-5ca2045eeb7c",
+      "title": "Müller Kalinka Kefir/Ayran",
+      "brand": "MÜLLER",
+      "price": "0.88 €",
+      "old_price": "1.29 €",
+      "discount": "-31%",
+      "price_per_unit": "1 kg = 1.76",
+      "period": "2026-12-27 - 2027-01-02"
     },
     {
-      "id": "84f2134f-8168-45a0-8920-ea8b5ed20927",
-      "title": "OUZO 12",
-      "brand": null,
+      "id": "9b982eb5-6e34-46ac-be1f-74cc6f670c35",
+      "title": "Kerrygold exta",
+      "brand": "KERRYGOLD",
+      "price": "1.85 €",
+      "old_price": "5.14 €",
+      "discount": "-64%",
+      "price_per_unit": "1 kg = 4.63",
+      "period": "2026-12-27 - 2027-01-02"
+    },
+    {
+      "id": "8fb69acf-b20f-4bad-94f0-fc4ada60e552",
+      "title": "auf alle Snack Day Artikel",
+      "brand": "SNACK DAY",
+      "price": "-15%",
+      "old_price": "-",
+      "discount": "Spare",
+      "price_per_unit": null,
+      "period": "2026-12-27 - 2027-01-02"
+    },
+    {
+      "id": "05d705f4-0a6e-47a4-82cb-865c66dbd508",
+      "title": "Nestlé Lion/KitKat",
+      "brand": "NESTLÈ",
+      "price": "1.99 €",
+      "old_price": "2.99 €",
+      "discount": "-33%",
+      "price_per_unit": "1 kg = 11.99/12.44/13.27",
+      "period": "2026-12-27 - 2027-01-02"
+    },
+    {
+      "id": "510660ae-f99e-47a6-8695-bf74044ea108",
+      "title": "Captain Morgan",
+      "brand": "Captain Morgan",
       "price": "8.99 €",
-      "old_price": "11.99 €",
-      "discount": "-25%",
+      "old_price": "12.99 €",
+      "discount": "-30%",
       "price_per_unit": "1 l = 12.84",
-      "period": "2026-12-20 - 2026-12-26"
+      "period": "2026-12-27 - 2027-01-02"
     },
     {
-      "id": "1f5d9526-b3b3-4298-88e2-4ae316a3b668",
-      "title": "TWIX",
+      "id": "4cc71428-3bdb-427e-9956-7d232e06425d",
+      "title": "Paulaner Spezi 12er",
+      "brand": "PAULANER",
+      "price": "7.49 €",
+      "old_price": "11.39 €",
+      "discount": "-34%",
+      "price_per_unit": "1 l = 1.89",
+      "period": "2026-12-27 - 2027-01-02"
+    },
+    {
+      "id": "bf73b218-1a81-4d5c-991e-b6df79558e55",
+      "title": "CA’ DEL LAGO Lugana DOP, Weißwein, trocken",
+      "brand": "CA’ DEL LAGO",
+      "price": "7.49 €",
+      "old_price": "8.99 €",
+      "discount": "-16%",
+      "price_per_unit": "1 l = 9.99",
+      "period": "2026-12-27 - 2027-01-02"
+    },
+    {
+      "id": "f73a6f67-6b90-4bd8-986c-b18441015fc2",
+      "title": "Tullamore D.E.W. Irish Whiskey",
       "brand": null,
-      "price": "3.99 €",
-      "old_price": "6.49 €",
+      "price": "12.99 €",
+      "old_price": "20.99 €",
       "discount": "-38%",
-      "price_per_unit": "1 kg = 7.98/8.67",
-      "period": "2026-12-20 - 2026-12-26"
+      "price_per_unit": "1 l = 18.56",
+      "period": "2026-12-27 - 2027-01-02"
     },
     {
-      "id": "04916c31-a8d1-433e-a529-c161abe5a93d",
-      "title": "funny-frisch Intense Chips",
-      "brand": "FUNNY-FRISCH",
-      "price": "1.19 €",
+      "id": "63e29676-0a16-4edd-8e74-880c9bd8c405",
+      "title": "Allini Bitterol Sprizz",
+      "brand": "ALLINI",
+      "price": "1.59 €",
       "old_price": "1.99 €",
-      "discount": "-40%",
-      "price_per_unit": "1 kg = 10.82",
-      "period": "2026-12-17 - 2026-12-26"
+      "discount": "-20%",
+      "price_per_unit": "1 l = 2.12",
+      "period": "2026-12-27 - 2027-01-02"
     },
     {
-      "id": "f245e5ee-da09-496f-b759-5ff2c8d81560",
-      "title": "Mila's World Katzenstreu",
-      "brand": "MILA'S WORLD",
-      "price": "3.55 €",
-      "old_price": "3.95 €",
-      "discount": "-10%",
-      "price_per_unit": "1 l = 0.59",
-      "period": "2026-12-20 - 2026-12-26"
+      "id": "de641b50-8c1b-4959-af59-d362a5c86a88",
+      "title": "Allini Rhabarber-Erdbeer Secco",
+      "brand": "ALLINI",
+      "price": "1.59 €",
+      "old_price": "1.99 €",
+      "discount": "-20%",
+      "price_per_unit": "1 l = 2.12",
+      "period": "2026-12-27 - 2027-01-02"
     },
     {
-      "id": "cde5183a-8108-4f28-9abb-36d18a5e0d66",
-      "title": "Mila's World Knusprige Kroketten",
-      "brand": "MILA'S WORLD",
-      "price": "1.95 €",
-      "old_price": "2.19 €",
-      "discount": "-10%",
-      "price_per_unit": "1 kg = 1.95",
-      "period": "2026-12-20 - 2026-12-26"
+      "id": "6cae54f4-9d99-47d6-9280-38a6490c67ea",
+      "title": "Allini Prosecco DOC frizzante, trocken",
+      "brand": "ALLINI",
+      "price": "2.89 €",
+      "old_price": "3.49 €",
+      "discount": "-17%",
+      "price_per_unit": "1 l = 3.85",
+      "period": "2026-12-27 - 2027-01-02"
     },
     {
-      "id": "21a59325-383c-49c6-b91f-92cf51ce1e30",
-      "title": "Mila's World Herzhafte Filets in Sauce",
-      "brand": "MILA'S WORLD",
-      "price": "2.99 €",
-      "old_price": "3.45 €",
-      "discount": "-13%",
-      "price_per_unit": "1 kg = 2.93",
-      "period": "2026-12-20 - 2026-12-26"
+      "id": "923befe5-f035-4b9c-8b4f-d98b6585c0a5",
+      "title": "PRINGLES",
+      "brand": null,
+      "price": "1.33 €",
+      "old_price": "2.79 €",
+      "discount": "-52%",
+      "price_per_unit": "1 kg = 7.19",
+      "period": "2026-12-27 - 2027-01-02"
     },
     {
-      "id": "a25ed602-f3b1-45b3-a083-afb3184d161c",
-      "title": "Max's World Herzhafte Pastete",
-      "brand": "MAX'S WORLD",
-      "price": "1.39 €",
-      "old_price": "1.59 €",
-      "discount": "-12%",
-      "price_per_unit": "1 kg = 1.74",
-      "period": "2026-12-20 - 2026-12-26"
-    },
-    {
-      "id": "345446f4-4e05-40f9-a5c0-52bc63bf646a",
-      "title": "Max's World Snacks",
-      "brand": "MAX'S WORLD",
-      "price": "3.59 €",
-      "old_price": "3.99 €",
-      "discount": "-10%",
-      "price_per_unit": "1 kg = 17.95",
-      "period": "2026-12-20 - 2026-12-26"
+      "id": "a6e4b11b-e6f5-43b0-b867-017dc45b7825",
+      "title": "M&M´S",
+      "brand": null,
+      "price": "1.29 €",
+      "old_price": "2.99 €",
+      "discount": "-56%",
+      "price_per_unit": "1 kg = 13.87/10.08/8.60",
+      "period": "2026-12-27 - 2027-01-02"
     },
     {
       "id": "1e41ed30-5a40-4355-bc03-f3a3d91f70db",
@@ -593,16 +343,6 @@
       "discount": "Ab 2 Stück",
       "price_per_unit": null,
       "period": "2026-12-21 - 2027-01-03"
-    },
-    {
-      "id": "e1f2e0df-0446-40fd-8e17-0bfbec0a4b2d",
-      "title": "auf Weihnachtsdeko",
-      "brand": null,
-      "price": "-20%",
-      "old_price": "-",
-      "discount": "Spare",
-      "price_per_unit": null,
-      "period": "2026-12-20 - 2026-12-26"
     },
     {
       "id": "210546cf-5218-4d53-94a7-939c42508a93",
