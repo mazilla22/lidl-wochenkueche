@@ -1,8 +1,8 @@
 {
   "store": "Lichtenrade",
   "store_id": "DE7395",
-  "updated": "2026-12-27T11:41:41.306442+00:00",
-  "count": 39,
+  "updated": "2026-12-28T14:03:47.601636+00:00",
+  "count": 40,
   "offers": [
     {
       "id": "966cfbe3-9e0b-4552-9e16-966dd9241aee",
@@ -28,10 +28,10 @@
       "id": "1908ab5e-0ea0-4ec4-93c3-288aacca1142",
       "title": "Red Bull Pack",
       "brand": "RED BULL",
-      "price": "17.99 €",
+      "price": "17.89 €",
       "old_price": "29.8 €",
       "discount": "-39%",
-      "price_per_unit": "1 l = 3.00",
+      "price_per_unit": "1 l = 2.98",
       "period": "2026-12-27 - 2027-01-02"
     },
     {
@@ -52,16 +52,6 @@
       "old_price": "1.99 €",
       "discount": "-35%",
       "price_per_unit": "1 kg = 6.45",
-      "period": "2026-12-27 - 2027-01-02"
-    },
-    {
-      "id": "85c28c42-b87f-4304-a7ba-455b16488ae7",
-      "title": "Ananas, lose",
-      "brand": null,
-      "price": "1.29 €/kg",
-      "old_price": "1.49 €/kg",
-      "discount": "-13%",
-      "price_per_unit": "kg-Preis",
       "period": "2026-12-27 - 2027-01-02"
     },
     {
@@ -215,6 +205,16 @@
       "period": "2026-12-27 - 2027-01-02"
     },
     {
+      "id": "fa79e8a1-6c79-441f-88e4-df366a269cce",
+      "title": "BALISTO",
+      "brand": null,
+      "price": "1.99 €",
+      "old_price": "3.49 €",
+      "discount": "-42%",
+      "price_per_unit": "1 kg = 13.45",
+      "period": "2026-12-27 - 2027-01-02"
+    },
+    {
       "id": "63e29676-0a16-4edd-8e74-880c9bd8c405",
       "title": "Allini Bitterol Sprizz",
       "brand": "ALLINI",
@@ -248,10 +248,10 @@
       "id": "923befe5-f035-4b9c-8b4f-d98b6585c0a5",
       "title": "PRINGLES",
       "brand": null,
-      "price": "1.33 €",
+      "price": "0.88 €",
       "old_price": "2.79 €",
-      "discount": "-52%",
-      "price_per_unit": "1 kg = 7.19",
+      "discount": "-68%",
+      "price_per_unit": "1 kg = 4.76",
       "period": "2026-12-27 - 2027-01-02"
     },
     {
@@ -265,6 +265,76 @@
       "period": "2026-12-27 - 2027-01-02"
     },
     {
+      "id": "50b3e285-1689-4d8f-8141-8c405cdad97e",
+      "title": "Berufshose",
+      "brand": null,
+      "price": "9.99 €",
+      "old_price": "12.99 €",
+      "discount": "-23%",
+      "price_per_unit": null,
+      "period": "2026-12-28 - 2026-12-31"
+    },
+    {
+      "id": "93089f18-b3d1-4b33-819d-7afbfa3a695c",
+      "title": "Crivit Mobilitätstrainer",
+      "brand": "CRIVIT",
+      "price": "14.99 €",
+      "old_price": "19.99 €",
+      "discount": "-25%",
+      "price_per_unit": null,
+      "period": "2026-12-28 - 2026-12-31"
+    },
+    {
+      "id": "40b28c1d-e986-40a9-8e86-217d577acfaf",
+      "title": "Livarno Silvester-Tischdekoration",
+      "brand": "LIVARNO",
+      "price": "0.75 €",
+      "old_price": "1 €",
+      "discount": "Ab 4 Stück",
+      "price_per_unit": null,
+      "period": "2026-12-28 - 2027-01-03"
+    },
+    {
+      "id": "dce1be7a-cfba-4c9e-b3a0-e497aaa74327",
+      "title": "Livarno Party-Artikel",
+      "brand": "LIVARNO",
+      "price": "0.75 €",
+      "old_price": "1 €",
+      "discount": "Ab 4 Stück",
+      "price_per_unit": null,
+      "period": "2026-12-28 - 2027-01-03"
+    },
+    {
+      "id": "cf7ef081-7277-4b03-a125-a89ab3c182ab",
+      "title": "Crivit Arm- und Beintrainer",
+      "brand": "CRIVIT",
+      "price": "24.99 €",
+      "old_price": "27.99 €",
+      "discount": "-10%",
+      "price_per_unit": null,
+      "period": "2026-12-28 - 2026-12-31"
+    },
+    {
+      "id": "3de800b6-a0c1-487d-8fdc-8f806baa62d0",
+      "title": "auf ausgewählte Schuhe",
+      "brand": null,
+      "price": "-30%",
+      "old_price": "-",
+      "discount": "Spare",
+      "price_per_unit": null,
+      "period": "2026-12-28 - 2027-01-03"
+    },
+    {
+      "id": "53d1c8ac-120a-4e76-ae56-07ba76995db4",
+      "title": "Sensiplast Pulsoximeter",
+      "brand": "SENSIPLAST",
+      "price": "9.99 €",
+      "old_price": "12.99 €",
+      "discount": "-23%",
+      "price_per_unit": null,
+      "period": "2026-12-28 - 2027-01-03"
+    },
+    {
       "id": "1e41ed30-5a40-4355-bc03-f3a3d91f70db",
       "title": "Cien Ionen-Haartrockner mit KI-Funktion",
       "brand": "CIEN",
@@ -273,66 +343,6 @@
       "discount": "-33%",
       "price_per_unit": null,
       "period": "2026-12-23 - 2026-12-30"
-    },
-    {
-      "id": "47550020-7e04-4315-bb43-762ab3097e22",
-      "title": "bodum Teebereiter",
-      "brand": "BODUM",
-      "price": "9.99 €",
-      "old_price": "11.99 €",
-      "discount": "-16%",
-      "price_per_unit": null,
-      "period": "2026-12-21 - 2026-12-27"
-    },
-    {
-      "id": "1e091e22-a53a-4df5-8f9d-f4409f94cab3",
-      "title": "Silvercrest Doppelschlitz-Toaster",
-      "brand": "SILVERCREST",
-      "price": "9.99 €",
-      "old_price": "14.99 €",
-      "discount": "-33%",
-      "price_per_unit": null,
-      "period": "2026-12-21 - 2026-12-27"
-    },
-    {
-      "id": "0b350eb6-8c26-4110-92df-ab90efeb6cb0",
-      "title": "Silvercrest Wasserkocher",
-      "brand": "SILVERCREST",
-      "price": "9.99 €",
-      "old_price": "14.99 €",
-      "discount": "-33%",
-      "price_per_unit": null,
-      "period": "2026-12-21 - 2026-12-27"
-    },
-    {
-      "id": "367fa693-e5f3-4b17-b6db-ffbcfebe0f13",
-      "title": "Silvercrest Aluguss-Schmorpfanne",
-      "brand": "SILVERCREST",
-      "price": "9.99 €",
-      "old_price": "14.99 €",
-      "discount": "-33%",
-      "price_per_unit": null,
-      "period": "2026-12-21 - 2026-12-27"
-    },
-    {
-      "id": "3eead462-ec8e-4904-bfdd-96b60de9345b",
-      "title": "auf Weihnachts-Bekleidung",
-      "brand": null,
-      "price": "-30%",
-      "old_price": "-",
-      "discount": "Spare",
-      "price_per_unit": null,
-      "period": "2026-12-21 - 2026-12-27"
-    },
-    {
-      "id": "ec598817-099a-406e-a716-b3b604549317",
-      "title": "auf Strenesse Blue Artikel",
-      "brand": "STRENESSE BLUE",
-      "price": "-30%",
-      "old_price": "-",
-      "discount": "Spare",
-      "price_per_unit": null,
-      "period": "2026-12-21 - 2026-12-27"
     },
     {
       "id": "3dd6b7ce-5ed5-4215-936d-5fdcff6fbcda",
