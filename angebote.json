@@ -1,9 +1,39 @@
 {
   "store": "Lichtenrade",
   "store_id": "DE7395",
-  "updated": "2026-12-28T14:03:47.601636+00:00",
-  "count": 40,
+  "updated": "2026-12-29T13:25:57.975615+00:00",
+  "count": 49,
   "offers": [
+    {
+      "id": "adbb273f-1b7b-477d-8a30-532944967384",
+      "title": "FUNNY-FRISCH Spezialitäten",
+      "brand": "FUNNY-FRISCH",
+      "price": "0.88 €",
+      "old_price": "1.99 €",
+      "discount": "-55%",
+      "price_per_unit": "1 kg = 7.33/9.78",
+      "period": "2026-12-30 - 2027-01-02"
+    },
+    {
+      "id": "8aa245ec-9d19-47d7-8355-2b8684bd0a93",
+      "title": "auf Feuerwerksartikel ab 50€",
+      "brand": null,
+      "price": "-5%",
+      "old_price": "-",
+      "discount": "Spare",
+      "price_per_unit": null,
+      "period": "2026-12-29 - 2026-12-31"
+    },
+    {
+      "id": "1ca901a2-15f6-4f2c-9fcf-f0e4ca2a4ded",
+      "title": "auf Feuerwerksartikel ab 100€",
+      "brand": null,
+      "price": "-10%",
+      "old_price": "-",
+      "discount": "Spare",
+      "price_per_unit": null,
+      "period": "2026-12-29 - 2026-12-31"
+    },
     {
       "id": "966cfbe3-9e0b-4552-9e16-966dd9241aee",
       "title": "Gustavo Gusto Steinofenpizza",
@@ -43,6 +73,16 @@
       "discount": "Spare",
       "price_per_unit": null,
       "period": "2026-12-27 - 2027-01-02"
+    },
+    {
+      "id": "18e7b70f-702d-4620-9bb0-51cfbedc7c53",
+      "title": "Himbeeren",
+      "brand": null,
+      "price": "1.79 €",
+      "old_price": "2.29 €",
+      "discount": "-21%",
+      "price_per_unit": "1 kg = 14.32",
+      "period": "2026-12-30 - 2027-01-02"
     },
     {
       "id": "21059b30-601e-4739-829b-40c50a95dd14",
@@ -263,6 +303,56 @@
       "discount": "-56%",
       "price_per_unit": "1 kg = 13.87/10.08/8.60",
       "period": "2026-12-27 - 2027-01-02"
+    },
+    {
+      "id": "52c40294-b536-4dd6-b8bb-d24aa2f4da6d",
+      "title": "WECO XXL-3-Stufen-Power-Batterie „The New Beastmaster“ **",
+      "brand": "WECO",
+      "price": "14.99 €",
+      "old_price": "17.99 €",
+      "discount": "-16%",
+      "price_per_unit": null,
+      "period": "2026-12-29 - 2026-12-31"
+    },
+    {
+      "id": "90ffcccf-b1cf-4608-aa9a-e17e60145b8d",
+      "title": "WECO Verbund-Batterie „Magic Dance“ **",
+      "brand": "WECO",
+      "price": "24.99 €",
+      "old_price": "29.99 €",
+      "discount": "-16%",
+      "price_per_unit": null,
+      "period": "2026-12-29 - 2026-12-31"
+    },
+    {
+      "id": "7586c38d-fe8e-4944-a7f0-0198a2de5e1b",
+      "title": "NICO Effekt-Batterie „Black Moon Burn“ **",
+      "brand": "NICO",
+      "price": "9.99 €",
+      "old_price": "11.99 €",
+      "discount": "-16%",
+      "price_per_unit": null,
+      "period": "2026-12-29 - 2026-12-31"
+    },
+    {
+      "id": "a52dde6b-999f-494c-8c7f-0fd3db447909",
+      "title": "WECO Knallbombetten „Flash Bang“ **",
+      "brand": "WECO",
+      "price": "2.99 €",
+      "old_price": "3.99 €",
+      "discount": "Ab 3 Stück",
+      "price_per_unit": null,
+      "period": "2026-12-29 - 2026-12-31"
+    },
+    {
+      "id": "d6e14eea-3b55-479f-89f2-be4beae0e851",
+      "title": "WECO Verbund-Batterie „Rising Colours“ **",
+      "brand": "WECO",
+      "price": "49.99 €",
+      "old_price": "54.99 €",
+      "discount": "-5€",
+      "price_per_unit": null,
+      "period": "2026-12-29 - 2026-12-31"
     },
     {
       "id": "50b3e285-1689-4d8f-8141-8c405cdad97e",
