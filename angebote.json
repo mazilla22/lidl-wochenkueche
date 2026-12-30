@@ -1,8 +1,8 @@
 {
   "store": "Lichtenrade",
   "store_id": "DE7395",
-  "updated": "2026-12-29T13:25:57.975615+00:00",
-  "count": 49,
+  "updated": "2026-12-30T12:42:54.436391+00:00",
+  "count": 58,
   "offers": [
     {
       "id": "adbb273f-1b7b-477d-8a30-532944967384",
@@ -73,6 +73,16 @@
       "discount": "Spare",
       "price_per_unit": null,
       "period": "2026-12-27 - 2027-01-02"
+    },
+    {
+      "id": "c15aa0bb-5e7a-407d-b700-837ca6f2cc97",
+      "title": "Dattelcherrytomaten",
+      "brand": null,
+      "price": "1.25 €",
+      "old_price": "1.59 €",
+      "discount": "-21%",
+      "price_per_unit": "1 kg = 2.50",
+      "period": "2026-12-30 - 2027-01-02"
     },
     {
       "id": "18e7b70f-702d-4620-9bb0-51cfbedc7c53",
@@ -165,6 +175,16 @@
       "period": "2026-12-27 - 2027-01-02"
     },
     {
+      "id": "39010fae-bf53-4cc0-b9d5-bb7124e4cb73",
+      "title": "Metzgerfrisch Chicken Nuggets",
+      "brand": "METZGERFRISCH",
+      "price": "5.99 €",
+      "old_price": "7.99 €",
+      "discount": "-25%",
+      "price_per_unit": "1 kg = 4.61",
+      "period": "2026-12-30 - 2027-01-02"
+    },
+    {
       "id": "768d89e0-b8dd-4b49-8550-5ca2045eeb7c",
       "title": "Müller Kalinka Kefir/Ayran",
       "brand": "MÜLLER",
@@ -183,6 +203,36 @@
       "discount": "-64%",
       "price_per_unit": "1 kg = 4.63",
       "period": "2026-12-27 - 2027-01-02"
+    },
+    {
+      "id": "e213256b-9d3a-40f5-8147-2925b5120947",
+      "title": "Frosta Fertiggericht",
+      "brand": "FROSTA",
+      "price": "2.49 €",
+      "old_price": "4.79 €",
+      "discount": "-48%",
+      "price_per_unit": "1 kg = 4.98/5.53",
+      "period": "2026-12-30 - 2027-01-02"
+    },
+    {
+      "id": "411fde50-73cd-4ead-bc7e-6ef365dfffe5",
+      "title": "Nestlé Choco Crossies/Choclait Chips",
+      "brand": "NESTLÉ",
+      "price": "1.79 €",
+      "old_price": "3.79 €",
+      "discount": "-52%",
+      "price_per_unit": "1 kg = 11.93/15.57",
+      "period": "2026-12-30 - 2027-01-02"
+    },
+    {
+      "id": "6539ffa1-032f-420f-b83e-dc30baabd74a",
+      "title": "Vemondo Veganer Bio Hafer Drink",
+      "brand": "VEMONDO",
+      "price": "1.49 €",
+      "old_price": "2.49 €",
+      "discount": "-40%",
+      "price_per_unit": "1 l = 0.75",
+      "period": "2026-12-30 - 2027-01-10"
     },
     {
       "id": "8fb69acf-b20f-4bad-94f0-fc4ada60e552",
@@ -303,6 +353,46 @@
       "discount": "-56%",
       "price_per_unit": "1 kg = 13.87/10.08/8.60",
       "period": "2026-12-27 - 2027-01-02"
+    },
+    {
+      "id": "0e160b69-563a-45d5-8705-db4927e63fb7",
+      "title": "Vileda Reinigungshelfer",
+      "brand": "VILEDA",
+      "price": "1.5 €",
+      "old_price": "2 €",
+      "discount": "Ab 4 Stück",
+      "price_per_unit": null,
+      "period": "2026-12-30 - 2027-01-05"
+    },
+    {
+      "id": "6de8c8fb-b628-4d0a-8886-4af7fbc505cb",
+      "title": "Essentials Reinigungshelfer",
+      "brand": "ESSENTIALS",
+      "price": "0.67 €",
+      "old_price": "1 €",
+      "discount": "Ab 4 Stück",
+      "price_per_unit": null,
+      "period": "2026-12-30 - 2027-01-05"
+    },
+    {
+      "id": "ddadcf5d-03f4-4a46-841e-d56aa814a887",
+      "title": "Kaufe das Vileda H2PrO-One-Set und erhalte -28% Rabatt auf die Ersatzbezüge",
+      "brand": "VILEDA",
+      "price": "-28%",
+      "old_price": "-",
+      "discount": "Spare",
+      "price_per_unit": null,
+      "period": "2026-12-30 - 2027-01-05"
+    },
+    {
+      "id": "8b6e9e11-078c-48e4-a003-e46c6e6d65ac",
+      "title": "Kaufe das Vileda H2PrO-Mop-Set und erhalte -28% Rabatt auf die Ersatzbezüge",
+      "brand": "VILEDA",
+      "price": "-28%",
+      "old_price": "-",
+      "discount": "Spare",
+      "price_per_unit": null,
+      "period": "2026-12-30 - 2027-01-05"
     },
     {
       "id": "52c40294-b536-4dd6-b8bb-d24aa2f4da6d",
