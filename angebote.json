@@ -1,8 +1,8 @@
 {
   "store": "Lichtenrade",
   "store_id": "DE7395",
-  "updated": "2026-12-30T12:42:54.436391+00:00",
-  "count": 58,
+  "updated": "2026-12-31T12:58:00.967074+00:00",
+  "count": 57,
   "offers": [
     {
       "id": "adbb273f-1b7b-477d-8a30-532944967384",
@@ -362,7 +362,7 @@
       "old_price": "2 €",
       "discount": "Ab 4 Stück",
       "price_per_unit": null,
-      "period": "2026-12-30 - 2027-01-05"
+      "period": "2026-12-30 - 2027-01-10"
     },
     {
       "id": "6de8c8fb-b628-4d0a-8886-4af7fbc505cb",
@@ -372,7 +372,7 @@
       "old_price": "1 €",
       "discount": "Ab 4 Stück",
       "price_per_unit": null,
-      "period": "2026-12-30 - 2027-01-05"
+      "period": "2026-12-30 - 2027-01-10"
     },
     {
       "id": "ddadcf5d-03f4-4a46-841e-d56aa814a887",
@@ -515,16 +515,6 @@
       "period": "2026-12-28 - 2027-01-03"
     },
     {
-      "id": "1e41ed30-5a40-4355-bc03-f3a3d91f70db",
-      "title": "Cien Ionen-Haartrockner mit KI-Funktion",
-      "brand": "CIEN",
-      "price": "33.33 €",
-      "old_price": "49.99 €",
-      "discount": "-33%",
-      "price_per_unit": null,
-      "period": "2026-12-23 - 2026-12-30"
-    },
-    {
       "id": "3dd6b7ce-5ed5-4215-936d-5fdcff6fbcda",
       "title": "Verschlussfix Bohrlochfüller",
       "brand": "VERSCHLUSSFIX",
@@ -542,7 +532,7 @@
       "old_price": "2 €",
       "discount": "Ab 3 Stück/Sets",
       "price_per_unit": null,
-      "period": "2026-12-07 - 2027-01-03"
+      "period": "2026-12-07 - 2027-01-10"
     },
     {
       "id": "50e86060-5de4-469a-b2c5-1b5245b078ca",
@@ -552,7 +542,7 @@
       "old_price": "6.99 €",
       "discount": "Ab 2 Stück/Sets",
       "price_per_unit": null,
-      "period": "2026-11-25 - 2027-01-03"
+      "period": "2026-11-25 - 2027-01-10"
     },
     {
       "id": "d5bf76c8-36a6-4ed3-be79-d9180788645c",
@@ -562,7 +552,7 @@
       "old_price": "2 €",
       "discount": "Ab 3 Stück",
       "price_per_unit": null,
-      "period": "2026-11-16 - 2027-01-03"
+      "period": "2026-11-16 - 2027-01-10"
     },
     {
       "id": "4fa03dcd-49b7-4c4e-a9e1-ba9e92b0d4d5",
@@ -572,7 +562,7 @@
       "old_price": "2 €",
       "discount": "Ab 3 Stück",
       "price_per_unit": null,
-      "period": "2026-08-17 - 2027-01-03"
+      "period": "2026-08-17 - 2027-01-10"
     },
     {
       "id": "45b1ca7b-8639-453d-aad0-93e7555be610",
